@@ -73,8 +73,8 @@ const Cart = ({ cartItems, cartCount }: CartProps) => {
   if (cartItems.length === 0) {
     return (
       <EcommerceLayout>
-        <div className="container mx-auto px-4 py-8">
-          <div className="text-center">
+        <div className="container mx-auto px-4 py-16">
+          <div className="ecom-card mx-auto max-w-xl rounded-3xl p-10 text-center">
             <div className="mb-6">
               <svg
                 className="mx-auto h-24 w-24 text-gray-300"
@@ -90,13 +90,13 @@ const Cart = ({ cartItems, cartCount }: CartProps) => {
                 />
               </svg>
             </div>
-            <h2 className="mb-4 text-2xl font-bold text-gray-800">Your cart is empty</h2>
+            <h2 className="mb-4 text-2xl font-semibold text-[#0b1220]">Your cart is empty</h2>
             <p className="mb-8 text-gray-600">
               Looks like you haven't added any items to your cart yet.
             </p>
             <Link
               href="/"
-              className="inline-flex items-center rounded-md bg-indigo-600 px-6 py-3 text-white hover:bg-indigo-700"
+              className="ecom-btn-primary inline-flex items-center rounded-full px-6 py-3 text-white"
             >
               <ArrowLeft className="mr-2 h-5 w-5" />
               Continue Shopping
@@ -109,7 +109,7 @@ const Cart = ({ cartItems, cartCount }: CartProps) => {
 
   return (
     <EcommerceLayout>
-      <div className="container mx-auto px-4 py-8">
+      <div className="container mx-auto px-4 py-10">
         {/* Breadcrumb */}
         <div className="mb-6">
           <nav className="flex" aria-label="Breadcrumb">
@@ -138,9 +138,9 @@ const Cart = ({ cartItems, cartCount }: CartProps) => {
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-3">
           {/* Cart Items */}
           <div className="lg:col-span-2">
-            <div className="rounded-lg bg-white shadow-sm">
+            <div className="ecom-card rounded-3xl">
               <div className="border-b px-6 py-4">
-                <h1 className="text-xl font-semibold text-gray-800">
+                <h1 className="text-xl font-semibold text-[#0b1220]">
                   Shopping Cart ({cartCount} items)
                 </h1>
               </div>
@@ -158,10 +158,10 @@ const Cart = ({ cartItems, cartCount }: CartProps) => {
                           className="h-20 w-20 rounded-md object-cover"
                         />
                         <div className="ml-4 flex-1">
-                          <h3 className="text-lg font-medium text-gray-800">
+                          <h3 className="text-lg font-semibold text-[#0b1220]">
                             <Link
                               href={route('product.detail', { slug: item.slug })}
-                              className="hover:text-indigo-600"
+                              className="hover:text-[#ff7a59]"
                             >
                               {item.name}
                             </Link>
@@ -175,7 +175,7 @@ const Cart = ({ cartItems, cartCount }: CartProps) => {
                               ))}
                             </div>
                           )}
-                          <div className="mt-2 text-lg font-semibold text-indigo-600">
+                          <div className="mt-2 text-lg font-semibold text-[#0f766e]">
                             ${item.price}
                           </div>
                         </div>
@@ -197,7 +197,7 @@ const Cart = ({ cartItems, cartCount }: CartProps) => {
                           </button>
                         </div>
                         <div className="ml-4 text-right">
-                          <div className="text-lg font-semibold text-gray-800">
+                          <div className="text-lg font-semibold text-[#0b1220]">
                             ${(item.price * item.quantity).toFixed(2)}
                           </div>
                           <button
@@ -217,8 +217,8 @@ const Cart = ({ cartItems, cartCount }: CartProps) => {
 
           {/* Order Summary */}
           <div className="lg:col-span-1">
-            <div className="rounded-lg bg-white p-6 shadow-sm">
-              <h2 className="mb-4 text-lg font-semibold text-gray-800">Order Summary</h2>
+            <div className="ecom-card rounded-3xl p-6">
+              <h2 className="mb-4 text-lg font-semibold text-[#0b1220]">Order Summary</h2>
               <div className="space-y-3">
                 <div className="flex justify-between">
                   <span className="text-gray-600">Subtotal</span>
@@ -230,20 +230,20 @@ const Cart = ({ cartItems, cartCount }: CartProps) => {
                 </div>
                 <div className="border-t pt-3">
                   <div className="flex justify-between">
-                    <span className="text-lg font-semibold text-gray-800">Total</span>
-                    <span className="text-lg font-semibold text-gray-800">${total.toFixed(2)}</span>
+                    <span className="text-lg font-semibold text-[#0b1220]">Total</span>
+                    <span className="text-lg font-semibold text-[#0b1220]">${total.toFixed(2)}</span>
                   </div>
                 </div>
               </div>
               <button
                 onClick={handleCheckout}
-                className="mt-6 w-full rounded-md bg-indigo-600 px-4 py-3 text-white hover:bg-indigo-700"
+                className="mt-6 w-full rounded-full ecom-btn-primary px-4 py-3 text-white"
               >
                 Proceed to Checkout
               </button>
               <Link
                 href="/"
-                className="mt-3 block w-full rounded-md border border-gray-300 px-4 py-3 text-center text-gray-700 hover:bg-gray-50"
+                className="mt-3 block w-full rounded-full border border-gray-300 px-4 py-3 text-center text-gray-700 hover:bg-gray-50"
               >
                 Continue Shopping
               </Link>

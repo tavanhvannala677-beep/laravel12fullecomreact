@@ -24,6 +24,7 @@ class CtaegoryStoreUpdateRequest extends FormRequest
         return [
             'name' => 'required|min:2|max:50|unique:categories,name,' . $this->category?->id,
             'image' => 'nullable|mimes:jpeg,png,jpg,gif,svg|max:2048',
+            'image_url' => 'nullable|url|max:2048',
             'description' => 'nullable|string',
             'parent_id' => 'nullable|exists:categories,id'
         ];

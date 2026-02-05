@@ -10,14 +10,12 @@ use App\Http\Requests\ProductUpdateRequest;
 use App\Models\Brand;
 use App\Models\Category;
 use Illuminate\Http\Request;
-use Inertia\Response;
 use App\Models\Product;
 use Illuminate\Http\RedirectResponse;
-use Inertia\Inertia;
 
 class ProductController extends Controller
 {
-    public function index(Request $request): Response
+    public function index(Request $request)
     {
         $perPage = $request->input('perPage', 10);
         $search = $request->input('search', '');
@@ -36,29 +34,17 @@ class ProductController extends Controller
             return $product;
         });
 
-        return Inertia::render('Admin/Products/Index', [
+        return view('admin.products.index', [
             'products' => $products,
-            'filters' => [
-                'search' => $search,
-                'sort' => $sort,
-                'direction' => $direction,
-                'perPage' => $perPage,
-                'page' => $request->input('page', 1),
-            ],
-            'can' => [
-                'create' => true,
-                'edit' => true,
-                'delete' => true
-            ]
         ]);
     }
 
-    public function create(Request $request): Response
+    public function create(Request $request)
     {
         $brands = Brand::select('id', 'name')->get();
         $categories = Category::select('id', 'name', 'parent_id')->with('descendants')->isParent()->get();
         $flattenedCategies = $this->flattenCategories($categories);
-        return Inertia::render('Admin/Products/Create', [
+        return view('admin.products.create', [
             'brands' => $brands,
             'categories' => $flattenedCategies,
         ]);
@@ -66,19 +52,18 @@ class ProductController extends Controller
 
     public function store(ProductStoreRequest $request): RedirectResponse
     {
-        $data = $request->only('name', 'description', 'status', 'brand_id', 'category_id', 'price', 'quantity', 'barcode', 'sku');
+        $data = $request->only('name', 'description', 'image_url', 'status', 'brand_id', 'category_id', 'price', 'quantity', 'barcode', 'sku');
         $product = Product::create($data);
         return redirect()->route('admin.products.edit', $product->id)->with('success', 'Product created successfully.');
     }
 
-    public function edit($id): Response
+    public function edit($id)
     {
         $product = Product::findOrFail($id);
-        $product->image = asset('storage/' . $product->image);
         $brands = Brand::select('id', 'name')->get();
         $categories = Category::select('id', 'name', 'parent_id')->with('descendants')->isParent()->get();
         $flattenedCategies = $this->flattenCategories($categories);
-        return Inertia::render('Admin/Products/Edit', [
+        return view('admin.products.edit', [
             'product' => $product,
             'brands' => $brands,
             'categories' => $flattenedCategies
@@ -87,7 +72,7 @@ class ProductController extends Controller
 
     public function update(ProductUpdateRequest $request, Product $product): RedirectResponse
     {
-        $data = $request->only('name', 'description', 'status', 'brand_id', 'category_id', 'price', 'quantity', 'barcode', 'sku');
+        $data = $request->only('name', 'description', 'image_url', 'status', 'brand_id', 'category_id', 'price', 'quantity', 'barcode', 'sku');
         $product->update($data);
         return redirect()->route('admin.products.index')->with('success', 'Product updated successfully.');
     }

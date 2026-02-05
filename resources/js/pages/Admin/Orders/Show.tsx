@@ -69,6 +69,7 @@ interface Order {
   created_at: string
   status: keyof typeof ORDER_STATUSES
   payment_status: keyof typeof PAYMENT_STATUSES
+  payment_slip_path?: string
   tracking_number?: string
   admin_notes?: string
   subtotal: number
@@ -102,25 +103,21 @@ const ORDER_STATUSES = {
     label: 'Pending',
     color: 'bg-yellow-100 text-yellow-800 dark:bg-yellow-900 dark:text-yellow-300',
   },
-  confirmed: {
-    label: 'Confirmed',
+  pending_payment: {
+    label: 'Pending Payment',
+    color: 'bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-300',
+  },
+  paid: {
+    label: 'Paid',
+    color: 'bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-300',
+  },
+  processing: {
+    label: 'Processing',
     color: 'bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-300',
   },
-  preparing: {
-    label: 'Preparing',
-    color: 'bg-purple-100 text-purple-800 dark:bg-purple-900 dark:text-purple-300',
-  },
-  ready_for_pickup: {
-    label: 'Ready for Pickup',
-    color: 'bg-indigo-100 text-indigo-800 dark:bg-indigo-900 dark:text-indigo-300',
-  },
-  out_for_delivery: {
-    label: 'Out for Delivery',
+  shipped: {
+    label: 'Shipped',
     color: 'bg-orange-100 text-orange-800 dark:bg-orange-900 dark:text-orange-300',
-  },
-  delivered: {
-    label: 'Delivered',
-    color: 'bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-300',
   },
   completed: {
     label: 'Completed',
@@ -129,6 +126,10 @@ const ORDER_STATUSES = {
   cancelled: {
     label: 'Cancelled',
     color: 'bg-red-100 text-red-800 dark:bg-red-900 dark:text-red-300',
+  },
+  refunded: {
+    label: 'Refunded',
+    color: 'bg-gray-100 text-gray-800 dark:bg-gray-900 dark:text-gray-300',
   },
 } as const
 
@@ -403,6 +404,19 @@ export default function OrderShow({ order }: OrderShowProps) {
                           order.payment_status?.slice(1) || 'Unknown'}
                       </span>
                     </div>
+                    {order.payment_slip_path && (
+                      <div className="flex justify-between">
+                        <span className="text-gray-500">Payment Slip:</span>
+                        <a
+                          href={`/storage/${order.payment_slip_path}`}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="text-indigo-600 hover:underline"
+                        >
+                          View
+                        </a>
+                      </div>
+                    )}
                     {order.tracking_number && (
                       <div className="flex justify-between">
                         <span className="text-gray-500">Tracking Number:</span>

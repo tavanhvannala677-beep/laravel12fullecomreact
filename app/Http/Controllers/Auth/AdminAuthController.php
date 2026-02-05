@@ -7,19 +7,15 @@ use App\Models\User;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
-use Inertia\Inertia;
-use Inertia\Response;
 
 class AdminAuthController extends Controller
 {
     /**
      * Show the admin login page.
      */
-    public function showLogin(): Response
+    public function showLogin()
     {
-        return Inertia::render('auth/login', [
-            'isAdmin' => true,
-        ]);
+        return view('auth.admin-login');
     }
 
     /**
@@ -47,7 +43,8 @@ class AdminAuthController extends Controller
             }
 
             $request->session()->regenerate();
-            return redirect()->intended('/admin/dashboard');
+            $request->session()->forget('url.intended');
+            return redirect('/admin/orders');
         }
 
         return back()->withErrors([

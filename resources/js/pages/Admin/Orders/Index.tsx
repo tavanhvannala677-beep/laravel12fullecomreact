@@ -24,6 +24,7 @@ export default function OrderIndex() {
     { key: 'status', type: 'badge', label: 'Status', sortable: true },
     { key: 'payment_status', type: 'badge', label: 'Payment Status', sortable: true },
     { key: 'payment_method', label: 'Payment Method', sortable: false },
+    { key: 'payment_slip', type: 'badge', label: 'Slip', sortable: false },
     { key: 'items_count', label: 'Items', sortable: false },
     { key: 'created_at', label: 'Order Date', sortable: true },
   ]

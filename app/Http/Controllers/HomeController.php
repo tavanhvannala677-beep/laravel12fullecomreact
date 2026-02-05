@@ -3,11 +3,11 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
-use Inertia\Inertia;
 use App\Http\Controllers\Controller;
 use App\Http\Resources\ProductListResource;
 use App\Http\Resources\ProductResource;
 use App\Models\Brand;
+use App\Models\Category;
 use App\Models\Product;
 
 class HomeController extends Controller
@@ -23,7 +23,7 @@ class HomeController extends Controller
             $brand->image = asset('storage/' . $brand->image);
             return $brand;
         });
-        return Inertia::render('Ecommerce/Home', [
+        return view('shop.home', [
             'title' => 'Welcome to Our Store',
             'description' => 'Explore our wide range of products and enjoy exclusive offers.',
             'bestSellingProducts' => $bestSellingProducts,
@@ -42,10 +42,44 @@ class HomeController extends Controller
                 ->limit(4)
                 ->get()
         );
-        return Inertia::render('Ecommerce/ProductDetail', [
+        return view('shop.detail', [
             'product' => $productResource->resolve(),
             'variationOptions' => request('options', []),
             'relatedProducts' => $relatedProducts->resolve(),
+        ]);
+    }
+
+    public function shop(Request $request)
+    {
+        $search = $request->input('search');
+        $categorySlug = $request->input('category');
+
+        $query = Product::query();
+
+        if ($search) {
+            $query->where('name', 'like', '%' . $search . '%');
+        }
+
+        if ($categorySlug) {
+            $category = Category::where('slug', $categorySlug)->first();
+            if ($category) {
+                $query->where('category_id', $category->id);
+            }
+        }
+
+        $paginator = $query->orderByDesc('created_at')->paginate(12)->withQueryString();
+        $products = ProductListResource::collection($paginator)->resolve();
+
+        $categories = Category::select('id', 'name', 'slug')->orderBy('name')->get();
+
+        return view('shop.list', [
+            'products' => $products,
+            'paginator' => $paginator,
+            'categories' => $categories,
+            'filters' => [
+                'search' => $search,
+                'category' => $categorySlug,
+            ],
         ]);
     }
 }

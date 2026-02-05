@@ -20,7 +20,7 @@ class ProductListResource extends JsonResource
             'slug' => $this->slug,
             'price' => $this->getPriceForFirstOptions(),
             'quantity' => $this->quantity,
-            'image' => $this->getFirstImageUrl('images', 'small'),
+            'image' => $this->image_url ?: $this->getFirstImageUrl('images', 'small'),
             'isDiscount' => false,
             'discount' => 0
         ];

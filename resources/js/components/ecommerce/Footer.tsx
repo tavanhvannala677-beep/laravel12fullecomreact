@@ -3,7 +3,7 @@ import { Clock, Facebook, Instagram, Mail, MapPin, Phone, Twitter, Youtube } fro
 
 export default function Footer() {
     return (
-        <footer className="bg-gray-800 pt-16 pb-6 text-white">
+        <footer className="bg-[#0b1220] pt-16 pb-6 text-white">
             <div className="container mx-auto px-4">
                 <div className="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">
                     {/* Logo and Description */}
@@ -18,25 +18,25 @@ export default function Footer() {
                         <div className="flex space-x-4">
                             <Link
                                 href="#"
-                                className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-700 transition-colors hover:bg-indigo-600"
+                                className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-700 transition-colors hover:bg-[#ff7a59]"
                             >
                                 <Facebook className="h-5 w-5 text-white" />
                             </Link>
                             <Link
                                 href="#"
-                                className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-700 transition-colors hover:bg-indigo-600"
+                                className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-700 transition-colors hover:bg-[#ff7a59]"
                             >
                                 <Twitter className="h-5 w-5 text-white" />
                             </Link>
                             <Link
                                 href="#"
-                                className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-700 transition-colors hover:bg-indigo-600"
+                                className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-700 transition-colors hover:bg-[#ff7a59]"
                             >
                                 <Instagram className="h-5 w-5 text-white" />
                             </Link>
                             <Link
                                 href="#"
-                                className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-700 transition-colors hover:bg-indigo-600"
+                                className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-700 transition-colors hover:bg-[#ff7a59]"
                             >
                                 <Youtube className="h-5 w-5 text-white" />
                             </Link>
@@ -122,7 +122,7 @@ export default function Footer() {
                         <h3 className="mb-4 text-lg font-semibold">Contact Us</h3>
                         <ul className="space-y-3">
                             <li className="flex items-start">
-                                <MapPin className="mt-1 mr-3 h-5 w-5 text-indigo-500" />
+                                <MapPin className="mt-1 mr-3 h-5 w-5 text-[#ff7a59]" />
                                 <span className="text-gray-400">
                                     1234 Market St, Suite 900
                                     <br />
@@ -130,15 +130,15 @@ export default function Footer() {
                                 </span>
                             </li>
                             <li className="flex items-center">
-                                <Phone className="mr-3 h-5 w-5 text-indigo-500" />
+                                <Phone className="mr-3 h-5 w-5 text-[#ff7a59]" />
                                 <span className="text-gray-400">+1 (800) 123-4567</span>
                             </li>
                             <li className="flex items-center">
-                                <Mail className="mr-3 h-5 w-5 text-indigo-500" />
+                                <Mail className="mr-3 h-5 w-5 text-[#ff7a59]" />
                                 <span className="text-gray-400">info@shopmart.com</span>
                             </li>
                             <li className="flex items-center">
-                                <Clock className="mr-3 h-5 w-5 text-indigo-500" />
+                                <Clock className="mr-3 h-5 w-5 text-[#ff7a59]" />
                                 <span className="text-gray-400">Mon-Fri: 9AM - 6PM</span>
                             </li>
                         </ul>

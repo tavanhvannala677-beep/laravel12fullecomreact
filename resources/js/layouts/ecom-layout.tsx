@@ -19,9 +19,10 @@ export default function EcomLayout({ children, title = 'R-Mart' }: EcommerceLayo
                 <meta name="author" content="R-Mart Team" />
                 <link rel="icon" href="/favicon.ico" />
             </Head>
-            <div className="min-h-screen bg-gray-50">
+            <div className="relative min-h-screen overflow-hidden ecom-app">
+                <div className="ecom-backdrop" aria-hidden="true" />
                 <Header />
-                <main>{children}</main>
+                <main className="relative z-10">{children}</main>
                 <Footer />
             </div>
         </>

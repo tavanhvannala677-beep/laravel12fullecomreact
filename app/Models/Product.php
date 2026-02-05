@@ -65,6 +65,9 @@ class Product extends Model implements HasMedia
 
     public function getFirstImageUrl($collectionName = 'images', $conversion = 'small'): string
     {
+        if (!empty($this->image_url)) {
+            return $this->image_url;
+        }
         if ($this->options->count() > 0) {
             foreach ($this->options as $option) {
                 $imageUrl = $option->getFirstMediaUrl($collectionName, $conversion);

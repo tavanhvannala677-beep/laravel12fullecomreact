@@ -3,11 +3,11 @@
 namespace App\Http\Controllers;
 
 use App\Services\CartService;
+use App\Services\InventoryService;
 use App\Models\Order;
 use App\Models\OrderItem;
 use App\Models\Product;
 use Illuminate\Http\Request;
-use Inertia\Inertia;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
 
@@ -15,12 +15,11 @@ class CartController extends Controller
 {
     public function index(CartService $cartService)
     {
-        return Inertia::render(
-            'Ecommerce/Cart',
-            [
-                'cartItems' => $cartService->getCartItems(),
-            ]
-        );
+        return view('shop.cart', [
+            'cartItems' => $cartService->getCartItems(),
+            'cartCount' => $cartService->getCartCount(),
+            'totalPrice' => $cartService->getTotalPrice(),
+        ]);
     }
 
     public function store(Request $request, Product $product, CartService $cartService)
@@ -31,7 +30,11 @@ class CartController extends Controller
             'option_ids' => ['nullable', 'array'],
             'quantity' => ['nullable', 'integer', 'min:1'],
         ]);
-        $cartService->addItemCart($product, $data['quantity'], $data['option_ids']);
+        $cartService->addItemCart(
+            $product,
+            $data['quantity'] ?? 1,
+            $data['option_ids'] ?? []
+        );
 
         return back()->with('success', 'Item added to cart successfully.');
     }
@@ -81,7 +84,7 @@ class CartController extends Controller
                 $billingData['zip'] === $shippingData['zip'] &&
                 $billingData['country'] === $shippingData['country']);
 
-        return Inertia::render('Ecommerce/Checkout', [
+        return view('shop.checkout', [
             'cartItems' => $cartItems,
             'totalQuantity' => $cartService->getTotalQuantity(),
             'totalPrice' => $cartService->getTotalPrice(),
@@ -107,7 +110,7 @@ class CartController extends Controller
             return redirect()->route('cart')->with('error', 'Your cart is empty.');
         }
 
-        return Inertia::render('Ecommerce/Payment', [
+        return view('shop.payment', [
             'cartItems' => $cartService->getCartItems(),
             'totalPrice' => $cartService->getTotalPrice(),
             'totalQuantity' => $cartService->getTotalQuantity(),
@@ -133,16 +136,16 @@ class CartController extends Controller
             'zip' => 'required|string|max:20',
             'country' => 'required|string|max:255',
             'notes' => 'nullable|string|max:1000',
-            // Shipping fields - make them required since we're copying from billing
-            'shipping_first_name' => 'required|string|max:255',
-            'shipping_last_name' => 'required|string|max:255',
-            'shipping_email' => 'required|email|max:255',
-            'shipping_phone' => 'required|string|max:20',
-            'shipping_address' => 'required|string|max:500',
-            'shipping_city' => 'required|string|max:255',
-            'shipping_state' => 'required|string|max:255',
-            'shipping_zip' => 'required|string|max:20',
-            'shipping_country' => 'required|string|max:255',
+            // Shipping fields - optional, fallback to billing
+            'shipping_first_name' => 'nullable|string|max:255',
+            'shipping_last_name' => 'nullable|string|max:255',
+            'shipping_email' => 'nullable|email|max:255',
+            'shipping_phone' => 'nullable|string|max:20',
+            'shipping_address' => 'nullable|string|max:500',
+            'shipping_city' => 'nullable|string|max:255',
+            'shipping_state' => 'nullable|string|max:255',
+            'shipping_zip' => 'nullable|string|max:20',
+            'shipping_country' => 'nullable|string|max:255',
         ]);
 
         // Store billing/shipping info in session for payment page
@@ -160,15 +163,15 @@ class CartController extends Controller
                 'notes' => $validated['notes'] ?? '',
             ],
             'checkout.shipping' => [
-                'first_name' => $validated['shipping_first_name'],
-                'last_name' => $validated['shipping_last_name'],
-                'email' => $validated['shipping_email'],
-                'phone' => $validated['shipping_phone'],
-                'address' => $validated['shipping_address'],
-                'city' => $validated['shipping_city'],
-                'state' => $validated['shipping_state'],
-                'zip' => $validated['shipping_zip'],
-                'country' => $validated['shipping_country'],
+                'first_name' => $validated['shipping_first_name'] ?? $validated['first_name'],
+                'last_name' => $validated['shipping_last_name'] ?? $validated['last_name'],
+                'email' => $validated['shipping_email'] ?? $validated['email'],
+                'phone' => $validated['shipping_phone'] ?? $validated['phone'],
+                'address' => $validated['shipping_address'] ?? $validated['address'],
+                'city' => $validated['shipping_city'] ?? $validated['city'],
+                'state' => $validated['shipping_state'] ?? $validated['state'],
+                'zip' => $validated['shipping_zip'] ?? $validated['zip'],
+                'country' => $validated['shipping_country'] ?? $validated['country'],
             ]
         ]);
 
@@ -184,7 +187,8 @@ class CartController extends Controller
         }
 
         $request->validate([
-            'payment_method' => 'required|string|in:card,paypal,apple-pay,cod',
+            'payment_method' => 'required|string|in:card,paypal,apple-pay,cod,bank_transfer',
+            'payment_reference' => 'nullable|string|max:255',
         ]);
 
         try {
@@ -198,13 +202,24 @@ class CartController extends Controller
                 return redirect()->route('cart.index')->with('error', 'Your cart is empty.');
             }
 
+            $paymentMethod = $request->payment_method;
+            $paymentStatus = 'pending';
+            $orderStatus = 'pending';
+
+            if ($paymentMethod === 'bank_transfer') {
+                $orderStatus = 'pending_payment';
+            } elseif (in_array($paymentMethod, ['card', 'paypal', 'apple-pay'], true)) {
+                $orderStatus = 'pending_payment';
+            }
+
             // Create the order
             $order = Order::create([
                 'order_number' => Order::generateOrderNumber(),
                 'user_id' => auth()->id(),
-                'payment_method' => $request->payment_method,
-                'payment_status' => 'pending',
-                'status' => 'pending',
+                'payment_method' => $paymentMethod,
+                'payment_status' => $paymentStatus,
+                'payment_reference' => $request->payment_reference,
+                'status' => $orderStatus,
                 'subtotal' => $cartService->getSubTotal(),
                 'tax_amount' => 0, // You can calculate tax based on your business logic
                 'shipping_amount' => 0, // You can calculate shipping based on your business logic
@@ -252,6 +267,8 @@ class CartController extends Controller
                 ]);
             }
 
+            app(InventoryService::class)->reserveFromCartItems($cartItems);
+
             // Clear the cart
             $cartService->clearCart();
 
@@ -278,12 +295,13 @@ class CartController extends Controller
             abort(403);
         }
 
-        return Inertia::render('Ecommerce/OrderComplete', [
+        return view('shop.order-complete', [
             'order' => [
                 'id' => $order->id,
                 'order_number' => $order->order_number,
                 'status' => $order->status,
                 'payment_status' => $order->payment_status,
+                'payment_method' => $order->payment_method,
                 'total_price' => $order->total_price,
                 'billing_full_name' => $order->billing_full_name,
                 'billing_email' => $order->billing_email,

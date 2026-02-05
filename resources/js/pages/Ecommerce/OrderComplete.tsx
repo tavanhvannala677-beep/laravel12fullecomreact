@@ -19,6 +19,7 @@ interface Order {
   order_number: string
   status: string
   payment_status: string
+  payment_method: string
   total_price: number
   billing_full_name: string
   billing_email: string
@@ -54,14 +55,14 @@ export default function OrderComplete({ order }: OrderCompleteProps) {
       <Head title={`Order Complete - ${order.order_number}`} />
 
       {/* Breadcrumb */}
-      <div className="bg-gray-100 py-3">
+      <div className="bg-white/70 py-3 backdrop-blur">
         <div className="container mx-auto px-4">
           <div className="flex items-center text-sm text-gray-600">
-            <Link href={route('home')} className="hover:text-indigo-600">
+            <Link href={route('home')} className="hover:text-[#ff7a59]">
               Home
             </Link>
             <span className="mx-2">/</span>
-            <Link href={route('cart.index')} className="hover:text-indigo-600">
+            <Link href={route('cart.index')} className="hover:text-[#ff7a59]">
               Shopping Cart
             </Link>
             <span className="mx-2">/</span>
@@ -94,10 +95,20 @@ export default function OrderComplete({ order }: OrderCompleteProps) {
             <p className="text-gray-600">
               Your order has been placed successfully. We'll send you an email confirmation shortly.
             </p>
+            {order.payment_method === 'bank_transfer' && order.payment_status === 'pending' && (
+              <div className="mt-4">
+                <Link
+                  href={route('orders.show', order.id)}
+                  className="text-sm text-[#ff7a59] hover:underline"
+                >
+                  Upload payment slip to confirm your order
+                </Link>
+              </div>
+            )}
           </div>
 
           {/* Order Details */}
-          <div className="mb-8 rounded-lg border bg-white shadow-sm">
+          <div className="mb-8 rounded-3xl border bg-white/90 shadow-sm">
             <div className="border-b p-6">
               <h2 className="mb-4 text-xl font-semibold">Order Details</h2>
               <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
@@ -162,7 +173,7 @@ export default function OrderComplete({ order }: OrderCompleteProps) {
             <div className="border-t bg-gray-50 p-6">
               <div className="flex justify-between text-lg font-semibold">
                 <span>Total</span>
-                <span className="text-indigo-600">{formatPrice(order.total_price)}</span>
+                <span className="text-[#0f766e]">{formatPrice(order.total_price)}</span>
               </div>
             </div>
           </div>
@@ -170,7 +181,7 @@ export default function OrderComplete({ order }: OrderCompleteProps) {
           {/* Billing & Shipping Information */}
           <div className="mb-8 grid grid-cols-1 gap-8 md:grid-cols-2">
             {/* Billing Address */}
-            <div className="rounded-lg border bg-white p-6 shadow-sm">
+            <div className="rounded-3xl border bg-white/90 p-6 shadow-sm">
               <h3 className="mb-4 text-lg font-semibold">Billing Address</h3>
               <div className="space-y-2 text-sm">
                 <p className="font-medium">{order.billing_full_name}</p>
@@ -184,7 +195,7 @@ export default function OrderComplete({ order }: OrderCompleteProps) {
             </div>
 
             {/* Shipping Address */}
-            <div className="rounded-lg border bg-white p-6 shadow-sm">
+            <div className="rounded-3xl border bg-white/90 p-6 shadow-sm">
               <h3 className="mb-4 text-lg font-semibold">Shipping Address</h3>
               <div className="space-y-2 text-sm">
                 <p className="font-medium">{order.shipping_full_name}</p>
@@ -201,7 +212,7 @@ export default function OrderComplete({ order }: OrderCompleteProps) {
           <div className="text-center">
             <Link
               href={route('home')}
-              className="inline-flex items-center rounded-md border border-transparent bg-indigo-600 px-6 py-3 text-base font-medium text-white hover:bg-indigo-700"
+              className="inline-flex items-center rounded-full ecom-btn-primary px-6 py-3 text-base font-medium text-white"
             >
               Continue Shopping
             </Link>

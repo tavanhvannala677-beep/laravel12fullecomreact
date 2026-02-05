@@ -1,0 +1,1405 @@
+0 verbose cli /opt/homebrew/Cellar/node/25.2.1/bin/node /opt/homebrew/bin/npm
+1 info using npm@11.6.2
+2 info using node@v25.2.1
+3 silly config load:file:/opt/homebrew/lib/node_modules/npm/npmrc
+4 silly config load:file:/Users/macbook/Documents/laravel12fullecomreact/.npmrc
+5 silly config load:file:/Users/macbook/.npmrc
+6 silly config load:file:/opt/homebrew/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:/Users/macbook/Documents/laravel12fullecomreact/.npm-cache/_logs/2026-02-04T10_33_24_130Z-
+10 verbose logfile /Users/macbook/Documents/laravel12fullecomreact/.npm-cache/_logs/2026-02-04T10_33_24_130Z-debug-0.log
+11 silly logfile done cleaning log files
+12 http fetch GET https://registry.npmjs.org/npm attempt 1 failed with ENOTFOUND
+13 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+14 silly idealTree buildDeps
+15 silly reify mark retired [
+15 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/acorn'
+15 silly reify ]
+16 silly reify mark retired [
+16 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/acorn-jsx'
+16 silly reify ]
+17 silly reify mark retired [ '/Users/macbook/Documents/laravel12fullecomreact/node_modules/ajv' ]
+18 silly reify mark retired [
+18 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/argparse'
+18 silly reify ]
+19 silly reify mark retired [
+19 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/aria-hidden'
+19 silly reify ]
+20 silly reify mark retired [
+20 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/array-buffer-byte-length'
+20 silly reify ]
+21 silly reify mark retired [
+21 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/array-includes'
+21 silly reify ]
+22 silly reify mark retired [
+22 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/array.prototype.findlast'
+22 silly reify ]
+23 silly reify mark retired [
+23 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/array.prototype.flat'
+23 silly reify ]
+24 silly reify mark retired [
+24 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/array.prototype.flatmap'
+24 silly reify ]
+25 silly reify mark retired [
+25 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/array.prototype.tosorted'
+25 silly reify ]
+26 silly reify mark retired [
+26 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/arraybuffer.prototype.slice'
+26 silly reify ]
+27 silly reify mark retired [
+27 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/async-function'
+27 silly reify ]
+28 silly reify mark retired [
+28 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/attr-accept'
+28 silly reify ]
+29 silly reify mark retired [
+29 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/autobind-decorator'
+29 silly reify ]
+30 silly reify mark retired [
+30 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/available-typed-arrays'
+30 silly reify ]
+31 silly reify mark retired [
+31 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/axios'
+31 silly reify ]
+32 silly reify mark retired [
+32 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/balanced-match'
+32 silly reify ]
+33 silly reify mark retired [
+33 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/brace-expansion'
+33 silly reify ]
+34 silly reify mark retired [
+34 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/call-bind'
+34 silly reify ]
+35 silly reify mark retired [
+35 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/call-bound'
+35 silly reify ]
+36 silly reify mark retired [
+36 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/browserslist'
+36 silly reify ]
+37 silly reify mark retired [
+37 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/callsites'
+37 silly reify ]
+38 silly reify mark retired [
+38 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/caniuse-lite'
+38 silly reify ]
+39 silly reify mark retired [
+39 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/class-variance-authority'
+39 silly reify ]
+40 silly reify mark retired [ '/Users/macbook/Documents/laravel12fullecomreact/node_modules/clsx' ]
+41 silly reify mark retired [
+41 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/concat-map'
+41 silly reify ]
+42 silly reify mark retired [
+42 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/concurrently'
+42 silly reify ]
+43 silly reify mark retired [
+43 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/convert-source-map'
+43 silly reify ]
+44 silly reify mark retired [
+44 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/cross-spawn'
+44 silly reify ]
+45 silly reify mark retired [
+45 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/csstype'
+45 silly reify ]
+46 silly reify mark retired [
+46 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/data-view-buffer'
+46 silly reify ]
+47 silly reify mark retired [
+47 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/data-view-byte-length'
+47 silly reify ]
+48 silly reify mark retired [
+48 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/data-view-byte-offset'
+48 silly reify ]
+49 silly reify mark retired [
+49 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/debug'
+49 silly reify ]
+50 silly reify mark retired [
+50 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/deep-is'
+50 silly reify ]
+51 silly reify mark retired [
+51 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/deepmerge'
+51 silly reify ]
+52 silly reify mark retired [
+52 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/define-data-property'
+52 silly reify ]
+53 silly reify mark retired [
+53 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/define-properties'
+53 silly reify ]
+54 silly reify mark retired [
+54 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/detect-node-es'
+54 silly reify ]
+55 silly reify mark retired [
+55 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/doctrine'
+55 silly reify ]
+56 silly reify mark retired [
+56 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/electron-to-chromium'
+56 silly reify ]
+57 silly reify mark retired [
+57 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/enhanced-resolve'
+57 silly reify ]
+58 silly reify mark retired [
+58 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/es-abstract'
+58 silly reify ]
+59 silly reify mark retired [
+59 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/es-iterator-helpers'
+59 silly reify ]
+60 silly reify mark retired [
+60 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/es-shim-unscopables'
+60 silly reify ]
+61 silly reify mark retired [
+61 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/es-to-primitive'
+61 silly reify ]
+62 silly reify mark retired [
+62 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/esbuild'
+62 silly reify ]
+63 silly reify mark retired [
+63 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/escape-string-regexp'
+63 silly reify ]
+64 silly reify mark retired [
+64 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/eslint'
+64 silly reify ]
+65 silly reify mark retired [
+65 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/eslint-config-prettier'
+65 silly reify ]
+66 silly reify mark retired [
+66 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/eslint-plugin-react'
+66 silly reify ]
+67 silly reify mark retired [
+67 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/eslint-plugin-react-hooks'
+67 silly reify ]
+68 silly reify mark retired [
+68 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/eslint-scope'
+68 silly reify ]
+69 silly reify mark retired [
+69 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/eslint-visitor-keys'
+69 silly reify ]
+70 silly reify mark retired [
+70 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/espree'
+70 silly reify ]
+71 silly reify mark retired [
+71 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/esquery'
+71 silly reify ]
+72 silly reify mark retired [
+72 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/esrecurse'
+72 silly reify ]
+73 silly reify mark retired [
+73 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/estraverse'
+73 silly reify ]
+74 silly reify mark retired [
+74 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/esutils'
+74 silly reify ]
+75 silly reify mark retired [
+75 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/fast-deep-equal'
+75 silly reify ]
+76 silly reify mark retired [
+76 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/fast-json-stable-stringify'
+76 silly reify ]
+77 silly reify mark retired [
+77 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/fast-levenshtein'
+77 silly reify ]
+78 silly reify mark retired [
+78 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/fastq'
+78 silly reify ]
+79 silly reify mark retired [
+79 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/file-entry-cache'
+79 silly reify ]
+80 silly reify mark retired [
+80 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/file-selector'
+80 silly reify ]
+81 silly reify mark retired [
+81 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/find-up'
+81 silly reify ]
+82 silly reify mark retired [
+82 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/flat-cache'
+82 silly reify ]
+83 silly reify mark retired [
+83 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/flatted'
+83 silly reify ]
+84 silly reify mark retired [
+84 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/follow-redirects'
+84 silly reify ]
+85 silly reify mark retired [
+85 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/for-each'
+85 silly reify ]
+86 silly reify mark retired [
+86 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/framer-motion'
+86 silly reify ]
+87 silly reify mark retired [
+87 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/form-data'
+87 silly reify ]
+88 silly reify mark retired [
+88 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/function.prototype.name'
+88 silly reify ]
+89 silly reify mark retired [
+89 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/functions-have-names'
+89 silly reify ]
+90 silly reify mark retired [
+90 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/gensync'
+90 silly reify ]
+91 silly reify mark retired [
+91 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/get-nonce'
+91 silly reify ]
+92 silly reify mark retired [
+92 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/get-symbol-description'
+92 silly reify ]
+93 silly reify mark retired [
+93 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/globals'
+93 silly reify ]
+94 silly reify mark retired [
+94 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/globalthis'
+94 silly reify ]
+95 silly reify mark retired [
+95 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/graphemer'
+95 silly reify ]
+96 silly reify mark retired [
+96 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/has-bigints'
+96 silly reify ]
+97 silly reify mark retired [
+97 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/has-property-descriptors'
+97 silly reify ]
+98 silly reify mark retired [
+98 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/has-proto'
+98 silly reify ]
+99 silly reify mark retired [
+99 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/ignore'
+99 silly reify ]
+100 silly reify mark retired [
+100 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/import-fresh'
+100 silly reify ]
+101 silly reify mark retired [
+101 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/imurmurhash'
+101 silly reify ]
+102 silly reify mark retired [
+102 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/internal-slot'
+102 silly reify ]
+103 silly reify mark retired [
+103 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-array-buffer'
+103 silly reify ]
+104 silly reify mark retired [
+104 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-async-function'
+104 silly reify ]
+105 silly reify mark retired [
+105 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-bigint'
+105 silly reify ]
+106 silly reify mark retired [
+106 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-boolean-object'
+106 silly reify ]
+107 silly reify mark retired [
+107 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-callable'
+107 silly reify ]
+108 silly reify mark retired [
+108 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-data-view'
+108 silly reify ]
+109 silly reify mark retired [
+109 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-date-object'
+109 silly reify ]
+110 silly reify mark retired [
+110 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-finalizationregistry'
+110 silly reify ]
+111 silly reify mark retired [
+111 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-generator-function'
+111 silly reify ]
+112 silly reify mark retired [
+112 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-map'
+112 silly reify ]
+113 silly reify mark retired [
+113 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-number-object'
+113 silly reify ]
+114 silly reify mark retired [
+114 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-regex'
+114 silly reify ]
+115 silly reify mark retired [
+115 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-set'
+115 silly reify ]
+116 silly reify mark retired [
+116 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-shared-array-buffer'
+116 silly reify ]
+117 silly reify mark retired [
+117 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-string'
+117 silly reify ]
+118 silly reify mark retired [
+118 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-symbol'
+118 silly reify ]
+119 silly reify mark retired [
+119 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-typed-array'
+119 silly reify ]
+120 silly reify mark retired [
+120 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-weakmap'
+120 silly reify ]
+121 silly reify mark retired [
+121 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-weakref'
+121 silly reify ]
+122 silly reify mark retired [
+122 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-weakset'
+122 silly reify ]
+123 silly reify mark retired [
+123 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/isarray'
+123 silly reify ]
+124 silly reify mark retired [
+124 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/isexe'
+124 silly reify ]
+125 silly reify mark retired [
+125 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/iterator.prototype'
+125 silly reify ]
+126 silly reify mark retired [ '/Users/macbook/Documents/laravel12fullecomreact/node_modules/jiti' ]
+127 silly reify mark retired [
+127 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/jodit'
+127 silly reify ]
+128 silly reify mark retired [
+128 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/jodit-react'
+128 silly reify ]
+129 silly reify mark retired [
+129 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/js-tokens'
+129 silly reify ]
+130 silly reify mark retired [
+130 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/js-yaml'
+130 silly reify ]
+131 silly reify mark retired [
+131 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/jsesc'
+131 silly reify ]
+132 silly reify mark retired [
+132 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/json-buffer'
+132 silly reify ]
+133 silly reify mark retired [
+133 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/json-schema-traverse'
+133 silly reify ]
+134 silly reify mark retired [
+134 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/json-stable-stringify-without-jsonify'
+134 silly reify ]
+135 silly reify mark retired [
+135 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/json5'
+135 silly reify ]
+136 silly reify mark retired [
+136 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/jsx-ast-utils'
+136 silly reify ]
+137 silly reify mark retired [ '/Users/macbook/Documents/laravel12fullecomreact/node_modules/keyv' ]
+138 silly reify mark retired [
+138 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/laravel-vite-plugin'
+138 silly reify ]
+139 silly reify mark retired [ '/Users/macbook/Documents/laravel12fullecomreact/node_modules/levn' ]
+140 silly reify mark retired [
+140 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lightningcss'
+140 silly reify ]
+141 silly reify mark retired [
+141 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lightningcss-darwin-arm64'
+141 silly reify ]
+142 silly reify mark retired [
+142 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/locate-path'
+142 silly reify ]
+143 silly reify mark retired [
+143 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lodash'
+143 silly reify ]
+144 silly reify mark retired [
+144 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lodash.isequal'
+144 silly reify ]
+145 silly reify mark retired [
+145 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lodash.merge'
+145 silly reify ]
+146 silly reify mark retired [
+146 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/loose-envify'
+146 silly reify ]
+147 silly reify mark retired [
+147 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lru-cache'
+147 silly reify ]
+148 silly reify mark retired [
+148 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lucide-react'
+148 silly reify ]
+149 silly reify mark retired [
+149 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/minimatch'
+149 silly reify ]
+150 silly reify mark retired [
+150 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/motion-dom'
+150 silly reify ]
+151 silly reify mark retired [
+151 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/motion-utils'
+151 silly reify ]
+152 silly reify mark retired [ '/Users/macbook/Documents/laravel12fullecomreact/node_modules/ms' ]
+153 silly reify mark retired [
+153 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/nanoid'
+153 silly reify ]
+154 silly reify mark retired [
+154 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/natural-compare'
+154 silly reify ]
+155 silly reify mark retired [
+155 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/node-releases'
+155 silly reify ]
+156 silly reify mark retired [
+156 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/object-inspect'
+156 silly reify ]
+157 silly reify mark retired [
+157 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/object-keys'
+157 silly reify ]
+158 silly reify mark retired [
+158 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/object.assign'
+158 silly reify ]
+159 silly reify mark retired [
+159 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/object.entries'
+159 silly reify ]
+160 silly reify mark retired [
+160 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/object.fromentries'
+160 silly reify ]
+161 silly reify mark retired [
+161 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/object.values'
+161 silly reify ]
+162 silly reify mark retired [
+162 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/own-keys'
+162 silly reify ]
+163 silly reify mark retired [
+163 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/optionator'
+163 silly reify ]
+164 silly reify mark retired [
+164 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/p-limit'
+164 silly reify ]
+165 silly reify mark retired [
+165 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/p-locate'
+165 silly reify ]
+166 silly reify mark retired [
+166 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/parent-module'
+166 silly reify ]
+167 silly reify mark retired [
+167 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/path-exists'
+167 silly reify ]
+168 silly reify mark retired [
+168 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/path-key'
+168 silly reify ]
+169 silly reify mark retired [
+169 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/postcss'
+169 silly reify ]
+170 silly reify mark retired [
+170 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/prelude-ls'
+170 silly reify ]
+171 silly reify mark retired [
+171 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/possible-typed-array-names'
+171 silly reify ]
+172 silly reify mark retired [
+172 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/prettier'
+172 silly reify ]
+173 silly reify mark retired [
+173 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/prettier-plugin-organize-imports'
+173 silly reify ]
+174 silly reify mark retired [
+174 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/prettier-plugin-tailwindcss'
+174 silly reify ]
+175 silly reify mark retired [
+175 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/prop-types'
+175 silly reify ]
+176 silly reify mark retired [
+176 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/punycode'
+176 silly reify ]
+177 silly reify mark retired [ '/Users/macbook/Documents/laravel12fullecomreact/node_modules/qs' ]
+178 silly reify mark retired [
+178 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react'
+178 silly reify ]
+179 silly reify mark retired [
+179 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-dom'
+179 silly reify ]
+180 silly reify mark retired [
+180 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-dropzone'
+180 silly reify ]
+181 silly reify mark retired [
+181 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-is'
+181 silly reify ]
+182 silly reify mark retired [
+182 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-refresh'
+182 silly reify ]
+183 silly reify mark retired [
+183 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-remove-scroll'
+183 silly reify ]
+184 silly reify mark retired [
+184 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-remove-scroll-bar'
+184 silly reify ]
+185 silly reify mark retired [
+185 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-style-singleton'
+185 silly reify ]
+186 silly reify mark retired [
+186 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-to-print'
+186 silly reify ]
+187 silly reify mark retired [
+187 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/reflect.getprototypeof'
+187 silly reify ]
+188 silly reify mark retired [
+188 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/regexp.prototype.flags'
+188 silly reify ]
+189 silly reify mark retired [
+189 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/resolve'
+189 silly reify ]
+190 silly reify mark retired [
+190 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/resolve-from'
+190 silly reify ]
+191 silly reify mark retired [
+191 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/rollup'
+191 silly reify ]
+192 silly reify mark retired [
+192 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/safe-push-apply'
+192 silly reify ]
+193 silly reify mark retired [
+193 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/safe-array-concat'
+193 silly reify ]
+194 silly reify mark retired [
+194 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/safe-regex-test'
+194 silly reify ]
+195 silly reify mark retired [
+195 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/scheduler'
+195 silly reify ]
+196 silly reify mark retired [
+196 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/set-function-length'
+196 silly reify ]
+197 silly reify mark retired [
+197 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/semver'
+197 silly reify ]
+198 silly reify mark retired [
+198 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/set-function-name'
+198 silly reify ]
+199 silly reify mark retired [
+199 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/set-proto'
+199 silly reify ]
+200 silly reify mark retired [
+200 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/shebang-command'
+200 silly reify ]
+201 silly reify mark retired [
+201 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/shebang-regex'
+201 silly reify ]
+202 silly reify mark retired [
+202 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/shell-quote'
+202 silly reify ]
+203 silly reify mark retired [
+203 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/side-channel'
+203 silly reify ]
+204 silly reify mark retired [
+204 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/side-channel-list'
+204 silly reify ]
+205 silly reify mark retired [
+205 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/side-channel-map'
+205 silly reify ]
+206 silly reify mark retired [
+206 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/side-channel-weakmap'
+206 silly reify ]
+207 silly reify mark retired [
+207 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/string.prototype.matchall'
+207 silly reify ]
+208 silly reify mark retired [
+208 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/string.prototype.repeat'
+208 silly reify ]
+209 silly reify mark retired [
+209 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/string.prototype.trim'
+209 silly reify ]
+210 silly reify mark retired [
+210 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/string.prototype.trimend'
+210 silly reify ]
+211 silly reify mark retired [
+211 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/string.prototype.trimstart'
+211 silly reify ]
+212 silly reify mark retired [
+212 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/strip-json-comments'
+212 silly reify ]
+213 silly reify mark retired [
+213 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/swiper'
+213 silly reify ]
+214 silly reify mark retired [
+214 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/tailwind-merge'
+214 silly reify ]
+215 silly reify mark retired [
+215 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/tabbable'
+215 silly reify ]
+216 silly reify mark retired [
+216 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/tailwindcss'
+216 silly reify ]
+217 silly reify mark retired [
+217 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/tailwindcss-animate'
+217 silly reify ]
+218 silly reify mark retired [
+218 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/tapable'
+218 silly reify ]
+219 silly reify mark retired [
+219 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/ts-api-utils'
+219 silly reify ]
+220 silly reify mark retired [
+220 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/type-check'
+220 silly reify ]
+221 silly reify mark retired [
+221 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/typed-array-buffer'
+221 silly reify ]
+222 silly reify mark retired [
+222 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/typed-array-byte-length'
+222 silly reify ]
+223 silly reify mark retired [
+223 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/typed-array-byte-offset'
+223 silly reify ]
+224 silly reify mark retired [
+224 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/typed-array-length'
+224 silly reify ]
+225 silly reify mark retired [
+225 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/typescript'
+225 silly reify ]
+226 silly reify mark retired [
+226 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/typescript-eslint'
+226 silly reify ]
+227 silly reify mark retired [
+227 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/unbox-primitive'
+227 silly reify ]
+228 silly reify mark retired [
+228 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/undici-types'
+228 silly reify ]
+229 silly reify mark retired [
+229 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/update-browserslist-db'
+229 silly reify ]
+230 silly reify mark retired [
+230 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/uri-js'
+230 silly reify ]
+231 silly reify mark retired [
+231 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/use-callback-ref'
+231 silly reify ]
+232 silly reify mark retired [
+232 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/use-sidecar'
+232 silly reify ]
+233 silly reify mark retired [ '/Users/macbook/Documents/laravel12fullecomreact/node_modules/vite' ]
+234 silly reify mark retired [
+234 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/which'
+234 silly reify ]
+235 silly reify mark retired [
+235 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/which-boxed-primitive'
+235 silly reify ]
+236 silly reify mark retired [
+236 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/which-builtin-type'
+236 silly reify ]
+237 silly reify mark retired [
+237 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/which-collection'
+237 silly reify ]
+238 silly reify mark retired [
+238 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/which-typed-array'
+238 silly reify ]
+239 silly reify mark retired [
+239 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/word-wrap'
+239 silly reify ]
+240 silly reify mark retired [
+240 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/yallist'
+240 silly reify ]
+241 silly reify mark retired [
+241 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/yocto-queue'
+241 silly reify ]
+242 silly reify mark retired [
+242 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@ampproject/remapping'
+242 silly reify ]
+243 silly reify mark retired [
+243 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/code-frame'
+243 silly reify ]
+244 silly reify mark retired [
+244 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/core'
+244 silly reify ]
+245 silly reify mark retired [
+245 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/compat-data'
+245 silly reify ]
+246 silly reify mark retired [
+246 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/generator'
+246 silly reify ]
+247 silly reify mark retired [
+247 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-compilation-targets'
+247 silly reify ]
+248 silly reify mark retired [
+248 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-module-imports'
+248 silly reify ]
+249 silly reify mark retired [
+249 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-module-transforms'
+249 silly reify ]
+250 silly reify mark retired [
+250 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-plugin-utils'
+250 silly reify ]
+251 silly reify mark retired [
+251 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-string-parser'
+251 silly reify ]
+252 silly reify mark retired [
+252 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-validator-identifier'
+252 silly reify ]
+253 silly reify mark retired [
+253 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-validator-option'
+253 silly reify ]
+254 silly reify mark retired [
+254 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helpers'
+254 silly reify ]
+255 silly reify mark retired [
+255 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/parser'
+255 silly reify ]
+256 silly reify mark retired [
+256 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/plugin-transform-react-jsx-self'
+256 silly reify ]
+257 silly reify mark retired [
+257 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/plugin-transform-react-jsx-source'
+257 silly reify ]
+258 silly reify mark retired [
+258 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/template'
+258 silly reify ]
+259 silly reify mark retired [
+259 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/traverse'
+259 silly reify ]
+260 silly reify mark retired [
+260 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/types'
+260 silly reify ]
+261 silly reify mark retired [
+261 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@esbuild/darwin-arm64'
+261 silly reify ]
+262 silly reify mark retired [
+262 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/config-array'
+262 silly reify ]
+263 silly reify mark retired [
+263 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/core'
+263 silly reify ]
+264 silly reify mark retired [
+264 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/eslintrc'
+264 silly reify ]
+265 silly reify mark retired [
+265 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/js'
+265 silly reify ]
+266 silly reify mark retired [
+266 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/object-schema'
+266 silly reify ]
+267 silly reify mark retired [
+267 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/plugin-kit'
+267 silly reify ]
+268 silly reify mark retired [
+268 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint-community/eslint-utils'
+268 silly reify ]
+269 silly reify mark retired [
+269 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint-community/regexpp'
+269 silly reify ]
+270 silly reify mark retired [
+270 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/core'
+270 silly reify ]
+271 silly reify mark retired [
+271 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/dom'
+271 silly reify ]
+272 silly reify mark retired [
+272 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/react'
+272 silly reify ]
+273 silly reify mark retired [
+273 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/react-dom'
+273 silly reify ]
+274 silly reify mark retired [
+274 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/utils'
+274 silly reify ]
+275 silly reify mark retired [
+275 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@headlessui/react'
+275 silly reify ]
+276 silly reify mark retired [
+276 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@humanfs/core'
+276 silly reify ]
+277 silly reify mark retired [
+277 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@humanfs/node'
+277 silly reify ]
+278 silly reify mark retired [
+278 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@humanwhocodes/module-importer'
+278 silly reify ]
+279 silly reify mark retired [
+279 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@humanwhocodes/retry'
+279 silly reify ]
+280 silly reify mark retired [
+280 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@inertiajs/core'
+280 silly reify ]
+281 silly reify mark retired [
+281 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@inertiajs/react'
+281 silly reify ]
+282 silly reify mark retired [
+282 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@jridgewell/gen-mapping'
+282 silly reify ]
+283 silly reify mark retired [
+283 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@jridgewell/set-array'
+283 silly reify ]
+284 silly reify mark retired [
+284 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@jridgewell/sourcemap-codec'
+284 silly reify ]
+285 silly reify mark retired [
+285 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@jridgewell/trace-mapping'
+285 silly reify ]
+286 silly reify mark retired [
+286 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/number'
+286 silly reify ]
+287 silly reify mark retired [
+287 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/primitive'
+287 silly reify ]
+288 silly reify mark retired [
+288 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-arrow'
+288 silly reify ]
+289 silly reify mark retired [
+289 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-avatar'
+289 silly reify ]
+290 silly reify mark retired [
+290 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-checkbox'
+290 silly reify ]
+291 silly reify mark retired [
+291 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-collapsible'
+291 silly reify ]
+292 silly reify mark retired [
+292 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-collection'
+292 silly reify ]
+293 silly reify mark retired [
+293 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-compose-refs'
+293 silly reify ]
+294 silly reify mark retired [
+294 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-context'
+294 silly reify ]
+295 silly reify mark retired [
+295 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-dialog'
+295 silly reify ]
+296 silly reify mark retired [
+296 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-direction'
+296 silly reify ]
+297 silly reify mark retired [
+297 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-dismissable-layer'
+297 silly reify ]
+298 silly reify mark retired [
+298 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-dropdown-menu'
+298 silly reify ]
+299 silly reify mark retired [
+299 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-focus-guards'
+299 silly reify ]
+300 silly reify mark retired [
+300 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-focus-scope'
+300 silly reify ]
+301 silly reify mark retired [
+301 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-id'
+301 silly reify ]
+302 silly reify mark retired [
+302 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-label'
+302 silly reify ]
+303 silly reify mark retired [
+303 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-menu'
+303 silly reify ]
+304 silly reify mark retired [
+304 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-navigation-menu'
+304 silly reify ]
+305 silly reify mark retired [
+305 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-popper'
+305 silly reify ]
+306 silly reify mark retired [
+306 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-portal'
+306 silly reify ]
+307 silly reify mark retired [
+307 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-presence'
+307 silly reify ]
+308 silly reify mark retired [
+308 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-primitive'
+308 silly reify ]
+309 silly reify mark retired [
+309 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-roving-focus'
+309 silly reify ]
+310 silly reify mark retired [
+310 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-select'
+310 silly reify ]
+311 silly reify mark retired [
+311 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-separator'
+311 silly reify ]
+312 silly reify mark retired [
+312 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-slot'
+312 silly reify ]
+313 silly reify mark retired [
+313 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-toggle'
+313 silly reify ]
+314 silly reify mark retired [
+314 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-toggle-group'
+314 silly reify ]
+315 silly reify mark retired [
+315 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-tooltip'
+315 silly reify ]
+316 silly reify mark retired [
+316 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-callback-ref'
+316 silly reify ]
+317 silly reify mark retired [
+317 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-controllable-state'
+317 silly reify ]
+318 silly reify mark retired [
+318 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-escape-keydown'
+318 silly reify ]
+319 silly reify mark retired [
+319 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-layout-effect'
+319 silly reify ]
+320 silly reify mark retired [
+320 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-previous'
+320 silly reify ]
+321 silly reify mark retired [
+321 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-rect'
+321 silly reify ]
+322 silly reify mark retired [
+322 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-size'
+322 silly reify ]
+323 silly reify mark retired [
+323 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-visually-hidden'
+323 silly reify ]
+324 silly reify mark retired [
+324 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/rect'
+324 silly reify ]
+325 silly reify mark retired [
+325 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-aria/focus'
+325 silly reify ]
+326 silly reify mark retired [
+326 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-aria/ssr'
+326 silly reify ]
+327 silly reify mark retired [
+327 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-aria/interactions'
+327 silly reify ]
+328 silly reify mark retired [
+328 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-aria/utils'
+328 silly reify ]
+329 silly reify mark retired [
+329 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-types/shared'
+329 silly reify ]
+330 silly reify mark retired [
+330 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@rollup/rollup-darwin-arm64'
+330 silly reify ]
+331 silly reify mark retired [
+331 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@swc/helpers'
+331 silly reify ]
+332 silly reify mark retired [
+332 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tailwindcss/node'
+332 silly reify ]
+333 silly reify mark retired [
+333 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tailwindcss/oxide'
+333 silly reify ]
+334 silly reify mark retired [
+334 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tailwindcss/oxide-darwin-arm64'
+334 silly reify ]
+335 silly reify mark retired [
+335 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-stately/utils'
+335 silly reify ]
+336 silly reify mark retired [
+336 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tanstack/react-virtual'
+336 silly reify ]
+337 silly reify mark retired [
+337 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/babel__core'
+337 silly reify ]
+338 silly reify mark retired [
+338 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/babel__generator'
+338 silly reify ]
+339 silly reify mark retired [
+339 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/babel__template'
+339 silly reify ]
+340 silly reify mark retired [
+340 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tanstack/virtual-core'
+340 silly reify ]
+341 silly reify mark retired [
+341 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/babel__traverse'
+341 silly reify ]
+342 silly reify mark retired [
+342 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/estree'
+342 silly reify ]
+343 silly reify mark retired [
+343 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tailwindcss/vite'
+343 silly reify ]
+344 silly reify mark retired [
+344 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/json-schema'
+344 silly reify ]
+345 silly reify mark retired [
+345 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/node'
+345 silly reify ]
+346 silly reify mark retired [
+346 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/react'
+346 silly reify ]
+347 silly reify mark retired [
+347 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/react-dom'
+347 silly reify ]
+348 silly reify mark retired [
+348 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/eslint-plugin'
+348 silly reify ]
+349 silly reify mark retired [
+349 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/parser'
+349 silly reify ]
+350 silly reify mark retired [
+350 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/scope-manager'
+350 silly reify ]
+351 silly reify mark retired [
+351 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/type-utils'
+351 silly reify ]
+352 silly reify mark retired [
+352 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/types'
+352 silly reify ]
+353 silly reify mark retired [
+353 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/typescript-estree'
+353 silly reify ]
+354 silly reify mark retired [
+354 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/utils'
+354 silly reify ]
+355 silly reify mark retired [
+355 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/visitor-keys'
+355 silly reify ]
+356 silly reify mark retired [
+356 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@vitejs/plugin-react'
+356 silly reify ]
+357 silly reify mark retired [
+357 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/detect-libc',
+357 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.bin/detect-libc'
+357 silly reify ]
+358 silly reify mark retired [
+358 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/tree-kill',
+358 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.bin/tree-kill'
+358 silly reify ]
+359 silly reify moves {
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/acorn': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.acorn-n9nm9bFW',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/acorn-jsx': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.acorn-jsx-YVnKyi3Z',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/ajv': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.ajv-vp3WjAr0',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/argparse': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.argparse-X6MlR6UC',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/aria-hidden': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.aria-hidden-wJtkqzd0',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/array-buffer-byte-length': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.array-buffer-byte-length-pBN6TDnn',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/array-includes': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.array-includes-VPGx0Vw1',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/array.prototype.findlast': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.array.prototype.findlast-vPRgwb81',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/array.prototype.flat': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.array.prototype.flat-ejDcNKIi',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/array.prototype.flatmap': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.array.prototype.flatmap-qrGHQZUi',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/array.prototype.tosorted': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.array.prototype.tosorted-xwfomxaa',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/arraybuffer.prototype.slice': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.arraybuffer.prototype.slice-5ULXUoPk',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/async-function': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.async-function-Sf9xnedf',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/attr-accept': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.attr-accept-8Wj6vfeS',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/autobind-decorator': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.autobind-decorator-2SscijrG',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/available-typed-arrays': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.available-typed-arrays-nYQrtkBK',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/axios': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.axios-DiyLddTx',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/balanced-match': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.balanced-match-jroNmiuG',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/brace-expansion': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.brace-expansion-ym53fQ8n',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/call-bind': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.call-bind-vj8FwB73',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/call-bound': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.call-bound-6ywclUNn',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/browserslist': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.browserslist-IOrSPkpN',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/callsites': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.callsites-7ce5M0Q0',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/caniuse-lite': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.caniuse-lite-OLcAm6Nr',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/class-variance-authority': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.class-variance-authority-Ty34BjaQ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/clsx': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.clsx-gzsV2hF2',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/concat-map': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.concat-map-64BhdjCH',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/concurrently': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.concurrently-T6K1vi8X',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/convert-source-map': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.convert-source-map-XxScrdOz',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/cross-spawn': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.cross-spawn-0w0AHd5S',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/csstype': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.csstype-ZPtVGByh',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/data-view-buffer': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.data-view-buffer-dFo6lDYU',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/data-view-byte-length': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.data-view-byte-length-PTUDDZjP',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/data-view-byte-offset': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.data-view-byte-offset-7L086KOU',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/debug': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.debug-M6ynV83V',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/deep-is': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.deep-is-WWafTvZY',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/deepmerge': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.deepmerge-P5Asou4M',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/define-data-property': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.define-data-property-y5Smp6wK',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/define-properties': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.define-properties-LulMc7xD',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/detect-node-es': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.detect-node-es-KoTOryvY',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/doctrine': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.doctrine-vj6tRaUL',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/electron-to-chromium': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.electron-to-chromium-GYS4NNXy',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/enhanced-resolve': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.enhanced-resolve-xbKkbMQY',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/es-abstract': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.es-abstract-pWHZSvwS',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/es-iterator-helpers': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.es-iterator-helpers-HaX54e62',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/es-shim-unscopables': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.es-shim-unscopables-LjQ3IHuh',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/es-to-primitive': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.es-to-primitive-acJSdyjF',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/esbuild': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.esbuild-F1zm74qc',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/escape-string-regexp': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.escape-string-regexp-Upc6iEPX',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/eslint': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.eslint-4TwWquMu',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/eslint-config-prettier': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.eslint-config-prettier-V9NCtj34',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/eslint-plugin-react': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.eslint-plugin-react-qkvQPITD',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/eslint-plugin-react-hooks': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.eslint-plugin-react-hooks-iRYR9eVs',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/eslint-scope': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.eslint-scope-DMW6dA09',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/eslint-visitor-keys': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.eslint-visitor-keys-9eax24iD',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/espree': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.espree-49dthZwY',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/esquery': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.esquery-3kSq44LO',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/esrecurse': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.esrecurse-0yKmpUwb',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/estraverse': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.estraverse-8p1SZAJ7',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/esutils': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.esutils-OGhPB6Tg',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/fast-deep-equal': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.fast-deep-equal-eBE3Yb3Q',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/fast-json-stable-stringify': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.fast-json-stable-stringify-UizFKWzi',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/fast-levenshtein': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.fast-levenshtein-8brrir53',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/fastq': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.fastq-NHxgixvQ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/file-entry-cache': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.file-entry-cache-SalLyNwR',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/file-selector': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.file-selector-YJ3P4jMn',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/find-up': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.find-up-GjM7oyh4',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/flat-cache': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.flat-cache-mWleznHh',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/flatted': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.flatted-SqfDKxhP',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/follow-redirects': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.follow-redirects-HfmBI5RK',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/for-each': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.for-each-lL95ZY7C',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/framer-motion': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.framer-motion-Mw1g4Sjb',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/form-data': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.form-data-5B9JmhXi',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/function.prototype.name': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.function.prototype.name-JRMH32dd',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/functions-have-names': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.functions-have-names-BMl1ZNz5',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/gensync': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.gensync-fi6YWp2O',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/get-nonce': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.get-nonce-Hp5I19F2',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/get-symbol-description': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.get-symbol-description-7VvgRuxm',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/globals': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.globals-feCiMbF3',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/globalthis': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.globalthis-N2bQziYY',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/graphemer': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.graphemer-mq2Dr6Ag',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/has-bigints': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.has-bigints-RJYHK0QG',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/has-property-descriptors': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.has-property-descriptors-TWpVpugJ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/has-proto': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.has-proto-ctqqJK0M',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/ignore': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.ignore-8xZPYG2N',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/import-fresh': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.import-fresh-vB6uvMZB',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/imurmurhash': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.imurmurhash-MH4PhqYq',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/internal-slot': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.internal-slot-kDcTZvWN',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-array-buffer': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-array-buffer-M3EcsLiF',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-async-function': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-async-function-Fvw9juuM',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-bigint': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-bigint-zgA8Md1Y',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-boolean-object': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-boolean-object-qVSjdJuQ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-callable': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-callable-7BOxSX2b',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-data-view': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-data-view-BS1XS3tp',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-date-object': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-date-object-R1USaJFd',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-finalizationregistry': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-finalizationregistry-FeLZGXqg',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-generator-function': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-generator-function-8VlxuEQj',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-map': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-map-kAHxgD9B',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-number-object': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-number-object-zP0m6IUK',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-regex': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-regex-JrG9lXQp',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-set': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-set-WNtg5MsW',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-shared-array-buffer': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-shared-array-buffer-dHepAdB7',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-string': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-string-QHfH7vcz',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-symbol': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-symbol-lKARs5Ue',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-typed-array': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-typed-array-oH69cGZK',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-weakmap': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-weakmap-a2YzI7dV',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-weakref': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-weakref-Ab00f4hA',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/is-weakset': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.is-weakset-KWrzNmJg',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/isarray': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.isarray-QzQJyHOJ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/isexe': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.isexe-2AkaYVqf',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/iterator.prototype': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.iterator.prototype-jgbOdgnR',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/jiti': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.jiti-yQYr8XB3',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/jodit': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.jodit-DGhJYAOg',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/jodit-react': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.jodit-react-QGYZV6FJ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/js-tokens': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.js-tokens-0Xhg7uBI',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/js-yaml': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.js-yaml-0hK1qNJj',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/jsesc': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.jsesc-6F2B6AjG',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/json-buffer': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.json-buffer-AcPbJdDg',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/json-schema-traverse': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.json-schema-traverse-dXa8utFD',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/json-stable-stringify-without-jsonify': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.json-stable-stringify-without-jsonify-dXYFg9UL',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/json5': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.json5-04DLL2zd',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/jsx-ast-utils': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.jsx-ast-utils-tS6wsewf',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/keyv': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.keyv-wrD8XBCd',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/laravel-vite-plugin': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.laravel-vite-plugin-xKN6ceM6',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/levn': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.levn-0UcTUL0a',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lightningcss': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.lightningcss-m5LD80dq',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lightningcss-darwin-arm64': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.lightningcss-darwin-arm64-JrtRJhTZ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/locate-path': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.locate-path-fhFnVgQ9',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lodash': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.lodash-CnTszCTH',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lodash.isequal': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.lodash.isequal-8KIhranY',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lodash.merge': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.lodash.merge-ASB5Teq1',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/loose-envify': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.loose-envify-ku067giY',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lru-cache': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.lru-cache-LOuw18LL',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/lucide-react': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.lucide-react-0tjnAdAS',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/minimatch': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.minimatch-NT2LCG5y',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/motion-dom': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.motion-dom-xGYBFeGZ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/motion-utils': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.motion-utils-TqzivtTr',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/ms': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.ms-aqWCwJI5',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/nanoid': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.nanoid-qR4zDCra',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/natural-compare': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.natural-compare-0aajFsov',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/node-releases': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.node-releases-IVH3cupc',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/object-inspect': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.object-inspect-1Tj0UVBn',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/object-keys': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.object-keys-fl7Dszz6',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/object.assign': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.object.assign-UJ0QaE3O',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/object.entries': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.object.entries-YuVBGu9A',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/object.fromentries': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.object.fromentries-ROdLW7d2',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/object.values': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.object.values-MzKy9M9d',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/own-keys': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.own-keys-GVXUx9yv',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/optionator': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.optionator-dgHSIMYq',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/p-limit': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.p-limit-g7zcOpRA',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/p-locate': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.p-locate-dbpTQUXl',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/parent-module': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.parent-module-AdruhOOQ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/path-exists': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.path-exists-zYEEkFtD',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/path-key': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.path-key-n4EbwlyZ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/postcss': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.postcss-JkrULmhb',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/prelude-ls': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.prelude-ls-KIEWpgrK',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/possible-typed-array-names': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.possible-typed-array-names-7WAl79ab',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/prettier': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.prettier-THwloje0',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/prettier-plugin-organize-imports': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.prettier-plugin-organize-imports-QrxNKkxR',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/prettier-plugin-tailwindcss': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.prettier-plugin-tailwindcss-ZVkxEaxK',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/prop-types': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.prop-types-3jR1LRBh',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/punycode': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.punycode-DTgUKkTB',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/qs': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.qs-HAZj0kiJ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.react-9o1UP8m0',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-dom': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.react-dom-U6k5trMM',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-dropzone': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.react-dropzone-AdvwBHdr',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-is': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.react-is-e7ue6Fsa',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-refresh': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.react-refresh-zyiX4qxM',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-remove-scroll': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.react-remove-scroll-1mTfnr5b',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-remove-scroll-bar': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.react-remove-scroll-bar-z2jiK7hC',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-style-singleton': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.react-style-singleton-9O5DZKPJ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/react-to-print': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.react-to-print-5yfDCVo2',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/reflect.getprototypeof': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.reflect.getprototypeof-4fYhzxHK',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/regexp.prototype.flags': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.regexp.prototype.flags-ss6pN9A8',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/resolve': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.resolve-Jc9cOBas',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/resolve-from': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.resolve-from-4J3rfggh',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/rollup': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.rollup-FwHrfGFb',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/safe-push-apply': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.safe-push-apply-WrDthfxF',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/safe-array-concat': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.safe-array-concat-Z0jNPfNk',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/safe-regex-test': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.safe-regex-test-bUFnX3Lw',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/scheduler': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.scheduler-WYTOEPRW',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/set-function-length': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.set-function-length-Jwsf8zAZ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/semver': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.semver-KKmZOTlI',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/set-function-name': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.set-function-name-d2NgXFov',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/set-proto': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.set-proto-bHCku1ih',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/shebang-command': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.shebang-command-Ag5WQ2hL',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/shebang-regex': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.shebang-regex-iRcJd7sd',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/shell-quote': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.shell-quote-J1n9v4Rn',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/side-channel': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.side-channel-deY4SCiV',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/side-channel-list': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.side-channel-list-DeojLtEl',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/side-channel-map': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.side-channel-map-KmTXcPZZ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/side-channel-weakmap': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.side-channel-weakmap-HCOjNkaQ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/string.prototype.matchall': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.string.prototype.matchall-Fhy9xcQW',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/string.prototype.repeat': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.string.prototype.repeat-Vz1tECI9',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/string.prototype.trim': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.string.prototype.trim-qyACC4As',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/string.prototype.trimend': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.string.prototype.trimend-xGgOYzbd',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/string.prototype.trimstart': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.string.prototype.trimstart-UDXcFmdV',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/strip-json-comments': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.strip-json-comments-6nlUsMx8',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/swiper': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.swiper-57rBaTLk',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/tailwind-merge': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.tailwind-merge-sLT1jQ5P',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/tabbable': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.tabbable-OJNtF7mw',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/tailwindcss': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.tailwindcss-8C6IH1OH',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/tailwindcss-animate': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.tailwindcss-animate-Ky7Mfkpc',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/tapable': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.tapable-wMSyhx8Q',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/ts-api-utils': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.ts-api-utils-E2wy7W3J',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/type-check': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.type-check-PsMTp6PA',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/typed-array-buffer': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.typed-array-buffer-ozP2JwPA',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/typed-array-byte-length': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.typed-array-byte-length-d9UZn8pB',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/typed-array-byte-offset': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.typed-array-byte-offset-wZnvVZ0q',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/typed-array-length': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.typed-array-length-i6lQFiti',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/typescript': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.typescript-aRVd4djd',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/typescript-eslint': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.typescript-eslint-dXLEjuNT',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/unbox-primitive': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.unbox-primitive-uKbjrefo',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/undici-types': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.undici-types-ksg9ptEm',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/update-browserslist-db': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.update-browserslist-db-rYHAp0Bm',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/uri-js': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.uri-js-LoSyLjDa',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/use-callback-ref': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.use-callback-ref-bx8Gtbop',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/use-sidecar': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.use-sidecar-Z1nGy1Vz',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/vite': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.vite-wYdx9hiz',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/which': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.which-RpMEmdnO',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/which-boxed-primitive': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.which-boxed-primitive-emFupTzf',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/which-builtin-type': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.which-builtin-type-EenA0W0B',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/which-collection': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.which-collection-TwPY4gCR',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/which-typed-array': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.which-typed-array-hisWPJrt',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/word-wrap': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.word-wrap-W7txFg30',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/yallist': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.yallist-36XSFnfB',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/yocto-queue': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.yocto-queue-zl3iav1U',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@ampproject/remapping': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@ampproject/.remapping-amaqGJce',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/code-frame': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.code-frame-ugEYLi9l',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/core': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.core-Di3iCa4l',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/compat-data': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.compat-data-072zMfIB',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/generator': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.generator-P0emugDE',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-compilation-targets': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.helper-compilation-targets-8AnLECT3',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-module-imports': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.helper-module-imports-jUFOJP5w',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-module-transforms': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.helper-module-transforms-FnTIDzi0',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-plugin-utils': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.helper-plugin-utils-FDddIHQI',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-string-parser': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.helper-string-parser-Q38uMhRR',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-validator-identifier': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.helper-validator-identifier-TNTSgEsJ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helper-validator-option': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.helper-validator-option-37HItbKF',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/helpers': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.helpers-VcjGfZ7M',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/parser': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.parser-1w3TPxxM',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/plugin-transform-react-jsx-self': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.plugin-transform-react-jsx-self-a21c0Yoy',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/plugin-transform-react-jsx-source': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.plugin-transform-react-jsx-source-HJjO5M3s',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/template': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.template-xyMiUqKu',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/traverse': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.traverse-vu83Htc9',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/types': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.types-6aXFch2O',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@esbuild/darwin-arm64': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@esbuild/.darwin-arm64-choO0UJ9',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/config-array': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/.config-array-i1667ts2',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/core': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/.core-S0ucsLgs',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/eslintrc': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/.eslintrc-pwSgeMng',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/js': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/.js-Eg3EAKx0',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/object-schema': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/.object-schema-bH927HOT',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/plugin-kit': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint/.plugin-kit-WwbP77CS',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint-community/eslint-utils': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint-community/.eslint-utils-oAMo1rr9',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint-community/regexpp': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@eslint-community/.regexpp-iipRTdgW',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/core': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/.core-vUv4ZRPn',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/dom': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/.dom-YruzP6XX',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/react': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/.react-jRiSwsJN',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/react-dom': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/.react-dom-H3fOd2LM',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/utils': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@floating-ui/.utils-pxEobVa2',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@headlessui/react': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@headlessui/.react-Xfm7Ovdv',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@humanfs/core': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@humanfs/.core-GHX6lZPf',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@humanfs/node': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@humanfs/.node-ljUIxQ0H',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@humanwhocodes/module-importer': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@humanwhocodes/.module-importer-6MG8GPjQ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@humanwhocodes/retry': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@humanwhocodes/.retry-ahszOmnN',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@inertiajs/core': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@inertiajs/.core-zCa4kf9J',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@inertiajs/react': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@inertiajs/.react-QGn6MWEh',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@jridgewell/gen-mapping': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@jridgewell/.gen-mapping-pubxlAJr',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@jridgewell/set-array': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@jridgewell/.set-array-fdPFfKbg',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@jridgewell/sourcemap-codec': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@jridgewell/.sourcemap-codec-BRM32CVj',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@jridgewell/trace-mapping': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@jridgewell/.trace-mapping-PsDkG1Fm',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/number': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.number-1JnEx6UL',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/primitive': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.primitive-q9mfHMzh',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-arrow': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-arrow-pS2tJYZX',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-avatar': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-avatar-Q52RQm8S',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-checkbox': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-checkbox-ZiqgQ7Xn',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-collapsible': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-collapsible-zHd2QVUx',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-collection': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-collection-walADeKo',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-compose-refs': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-compose-refs-BgxKnuP2',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-context': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-context-du2c6TO0',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-dialog': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-dialog-CF49BzfD',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-direction': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-direction-fsNzQNP8',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-dismissable-layer': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-dismissable-layer-Jb8NTNGi',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-dropdown-menu': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-dropdown-menu-FrN0McWQ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-focus-guards': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-focus-guards-GgPpaywI',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-focus-scope': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-focus-scope-JqC1V6HO',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-id': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-id-2PS37MIg',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-label': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-label-PPIObesJ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-menu': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-menu-1mAEehGL',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-navigation-menu': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-navigation-menu-z8nndcUE',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-popper': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-popper-0IMjPVE8',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-portal': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-portal-pyQXJgOe',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-presence': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-presence-my91NVuJ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-primitive': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-primitive-joSZH8Gh',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-roving-focus': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-roving-focus-7Lx0Uivl',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-select': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-select-ENawZzUF',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-separator': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-separator-y5a1nrJQ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-slot': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-slot-mqafjlSz',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-toggle': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-toggle-MGD5sStK',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-toggle-group': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-toggle-group-Th4L9MI0',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-tooltip': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-tooltip-e77ID5Hg',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-callback-ref': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-use-callback-ref-3xDnQapY',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-controllable-state': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-use-controllable-state-BAhEhJl9',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-escape-keydown': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-use-escape-keydown-4cgg8zd2',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-layout-effect': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-use-layout-effect-sqe1bh2Q',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-previous': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-use-previous-r3wLYUAV',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-rect': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-use-rect-6AYhKb8j',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-use-size': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-use-size-0GVhv9Gk',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/react-visually-hidden': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.react-visually-hidden-aZ7qw7KO',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/rect': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@radix-ui/.rect-sygTur31',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-aria/focus': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-aria/.focus-aaVDN4mQ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-aria/ssr': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-aria/.ssr-njWc6pbZ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-aria/interactions': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-aria/.interactions-dAUSiBEt',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-aria/utils': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-aria/.utils-ZFwasA8O',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-types/shared': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-types/.shared-CxJX1xYi',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@rollup/rollup-darwin-arm64': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@rollup/.rollup-darwin-arm64-3FD2sWJj',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@swc/helpers': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@swc/.helpers-yrEaAOyO',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tailwindcss/node': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tailwindcss/.node-DyJqDEjv',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tailwindcss/oxide': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tailwindcss/.oxide-ru7uZJVM',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tailwindcss/oxide-darwin-arm64': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tailwindcss/.oxide-darwin-arm64-oTcGdYDh',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-stately/utils': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@react-stately/.utils-dc4u7cEV',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tanstack/react-virtual': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tanstack/.react-virtual-yInYdNgp',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/babel__core': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/.babel__core-dzPNCRXi',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/babel__generator': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/.babel__generator-WfjINEQC',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/babel__template': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/.babel__template-RV6xGHao',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tanstack/virtual-core': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tanstack/.virtual-core-i9Qsx5aZ',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/babel__traverse': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/.babel__traverse-fLKgcBY5',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/estree': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/.estree-dAUeJbH4',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tailwindcss/vite': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@tailwindcss/.vite-9XxEJyGf',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/json-schema': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/.json-schema-VCMZYrHE',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/node': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/.node-oo7YWAX5',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/react': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/.react-QDHmc71G',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/react-dom': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@types/.react-dom-HIX41TWS',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/eslint-plugin': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/.eslint-plugin-nfEhxMeR',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/parser': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/.parser-oajTVBxz',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/scope-manager': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/.scope-manager-jn25jO8x',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/type-utils': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/.type-utils-Kda6PdZt',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/types': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/.types-bdNtSTYA',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/typescript-estree': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/.typescript-estree-LNEH0gYa',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/utils': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/.utils-vEtHQe4L',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/visitor-keys': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@typescript-eslint/.visitor-keys-d6GkTpLw',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@vitejs/plugin-react': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@vitejs/.plugin-react-Q3XTYXYh',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/detect-libc': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.detect-libc-Y4Gld5wu',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.bin/detect-libc': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.bin/.detect-libc-qP9yErcp',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/tree-kill': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.tree-kill-6XI5f5P9',
+359 silly reify   '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.bin/tree-kill': '/Users/macbook/Documents/laravel12fullecomreact/node_modules/.bin/.tree-kill-olK6w3Ly'
+359 silly reify }
+360 verbose stack Error: ENOTEMPTY: directory not empty, rename '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/traverse' -> '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.traverse-vu83Htc9'
+360 verbose stack     at async Object.rename (node:internal/fs/promises:786:10)
+360 verbose stack     at async moveFile (/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/fs/lib/move-file.js:30:5)
+360 verbose stack     at async Promise.allSettled (index 244)
+360 verbose stack     at async [reifyPackages] (/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:313:11)
+360 verbose stack     at async Arborist.reify (/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:125:5)
+360 verbose stack     at async Install.exec (/opt/homebrew/lib/node_modules/npm/lib/commands/install.js:150:5)
+360 verbose stack     at async Npm.exec (/opt/homebrew/lib/node_modules/npm/lib/npm.js:208:9)
+360 verbose stack     at async module.exports (/opt/homebrew/lib/node_modules/npm/lib/cli/entry.js:67:5)
+361 error code ENOTEMPTY
+362 error syscall rename
+363 error path /Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/traverse
+364 error dest /Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.traverse-vu83Htc9
+365 error errno -66
+366 error ENOTEMPTY: directory not empty, rename '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/traverse' -> '/Users/macbook/Documents/laravel12fullecomreact/node_modules/@babel/.traverse-vu83Htc9'
+367 silly unfinished npm timer reify 1770201204268
+368 silly unfinished npm timer reify:retireShallow 1770201204404
+369 verbose cwd /Users/macbook/Documents/laravel12fullecomreact
+370 verbose os Darwin 24.6.0
+371 verbose node v25.2.1
+372 verbose npm  v11.6.2
+373 verbose exit -66
+374 verbose code -66
+375 error A complete log of this run can be found in: /Users/macbook/Documents/laravel12fullecomreact/.npm-cache/_logs/2026-02-04T10_33_24_130Z-debug-0.log

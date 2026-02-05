@@ -301,14 +301,14 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
   return (
     <EcommerceLayout>
       {/* Breadcrumb */}
-      <div className="bg-gray-100 py-3">
+      <div className="bg-white/70 py-3 backdrop-blur">
         <div className="container mx-auto px-4">
           <div className="flex items-center text-sm text-gray-600">
-            <Link href="/" className="hover:text-indigo-600">
+            <Link href="/" className="hover:text-[#ff7a59]">
               Home
             </Link>
             <span className="mx-2">/</span>
-            <Link href="/products" className="hover:text-indigo-600">
+            <Link href={route('shop')} className="hover:text-[#ff7a59]">
               Products
             </Link>
             <span className="mx-2">/</span>
@@ -319,7 +319,7 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
 
       {/* Main Content */}
       <div className="container mx-auto px-4 py-8">
-        <div className="overflow-hidden rounded-lg bg-white shadow-sm">
+        <div className="overflow-hidden rounded-3xl ecom-card">
           <div className="flex flex-col lg:flex-row">
             {/* Product Images */}
             <div className="w-full p-6 lg:w-2/5">
@@ -345,7 +345,7 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
                     key={index}
                     onClick={() => setActiveImage(index)}
                     className={`overflow-hidden rounded-md border-2 ${
-                      activeImage === index ? 'border-indigo-600' : 'border-transparent'
+                      activeImage === index ? 'border-[#ff7a59]' : 'border-transparent'
                     }`}
                   >
                     <img
@@ -384,7 +384,7 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
 
                 {/* Price and Stock Status */}
                 <div className="mb-4 flex items-center">
-                  <span className="text-3xl font-bold text-indigo-600">
+                  <span className="text-3xl font-bold text-[#0f766e]">
                     ${computedProduct.price}
                   </span>
                   {computedProduct.variation && (
@@ -402,7 +402,7 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
                         : 'Out of Stock'}
                   </span>
                   <span className="flex items-center">
-                    <RefreshCw className="mr-1 text-blue-500" size={16} />
+                    <RefreshCw className="mr-1 text-[#ff7a59]" size={16} />
                     Free Shipping
                   </span>
                 </div>
@@ -423,7 +423,7 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
                           onClick={() => handleOptionSelect(type.id, option)}
                           className={`rounded-md border px-4 py-2 transition-colors ${
                             isSelected
-                              ? 'border-indigo-600 bg-indigo-50 text-indigo-600'
+                              ? 'border-[#ff7a59] bg-[#fff1eb] text-[#ff7a59]'
                               : 'border-gray-300 text-gray-600 hover:border-gray-400'
                           }`}
                         >
@@ -441,7 +441,7 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
                 <div className="flex w-32 items-center rounded-md border">
                   <button
                     onClick={() => setQuantity((q) => Math.max(1, q - 1))}
-                    className="px-3 py-1 text-gray-600 hover:text-indigo-600"
+                    className="px-3 py-1 text-gray-600 hover:text-[#ff7a59]"
                   >
                     <Minus size={16} />
                   </button>
@@ -454,7 +454,7 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
                   />
                   <button
                     onClick={() => setQuantity((q) => q + 1)}
-                    className="px-3 py-1 text-gray-600 hover:text-indigo-600"
+                    className="px-3 py-1 text-gray-600 hover:text-[#ff7a59]"
                   >
                     <Plus size={16} />
                   </button>
@@ -468,20 +468,20 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
                   disabled={
                     !computedProduct.quantity || computedProduct.quantity === 0 || form.processing
                   }
-                  className="flex flex-1 items-center justify-center rounded-md bg-indigo-600 px-6 py-3 text-white hover:bg-indigo-700 disabled:cursor-not-allowed disabled:bg-gray-400"
+                  className="flex flex-1 items-center justify-center rounded-full ecom-btn-primary px-6 py-3 text-white disabled:cursor-not-allowed disabled:bg-gray-400"
                 >
                   <ShoppingCart className="mr-2" size={20} /> Add to Cart
                 </button>
                 <button
                   disabled={!computedProduct.quantity || computedProduct.quantity === 0}
-                  className="flex flex-1 items-center justify-center rounded-md bg-gray-800 px-6 py-3 text-white hover:bg-gray-900 disabled:cursor-not-allowed disabled:bg-gray-400"
+                  className="flex flex-1 items-center justify-center rounded-full bg-[#0b1220] px-6 py-3 text-white hover:bg-black disabled:cursor-not-allowed disabled:bg-gray-400"
                 >
                   <Zap className="mr-2" size={20} /> Buy Now
                 </button>
-                <button className="rounded-md border border-gray-300 p-3 text-gray-600 hover:bg-gray-100">
+                <button className="rounded-full border border-gray-300 p-3 text-gray-600 hover:bg-gray-100">
                   <Heart size={20} />
                 </button>
-                <button className="rounded-md border border-gray-300 p-3 text-gray-600 hover:bg-gray-100">
+                <button className="rounded-full border border-gray-300 p-3 text-gray-600 hover:bg-gray-100">
                   <RefreshCw size={20} />
                 </button>
               </div>
@@ -490,15 +490,15 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
               <div className="border-t pt-4">
                 <div className="flex flex-col text-sm text-gray-600 sm:flex-row sm:items-center">
                   <div className="mb-2 flex items-center sm:mr-6 sm:mb-0">
-                    <Shield className="mr-2 text-indigo-500" size={16} />
+                    <Shield className="mr-2 text-[#ff7a59]" size={16} />
                     <span>1 Year Warranty</span>
                   </div>
                   <div className="mb-2 flex items-center sm:mr-6 sm:mb-0">
-                    <RefreshCw className="mr-2 text-indigo-500" size={16} />
+                    <RefreshCw className="mr-2 text-[#ff7a59]" size={16} />
                     <span>30-Day Return Policy</span>
                   </div>
                   <div className="flex items-center">
-                    <Lock className="mr-2 text-indigo-500" size={16} />
+                    <Lock className="mr-2 text-[#ff7a59]" size={16} />
                     <span>Secure Checkout</span>
                   </div>
                 </div>
@@ -531,7 +531,7 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
                 onClick={() => setActiveTab('description')}
                 className={`px-6 py-4 text-sm font-medium focus:outline-none ${
                   activeTab === 'description'
-                    ? 'border-b-2 border-indigo-600 text-indigo-600'
+                    ? 'border-b-2 border-[#ff7a59] text-[#ff7a59]'
                     : 'text-gray-500 hover:text-gray-700'
                 }`}
               >
@@ -541,7 +541,7 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
                 onClick={() => setActiveTab('specs')}
                 className={`px-6 py-4 text-sm font-medium focus:outline-none ${
                   activeTab === 'specs'
-                    ? 'border-b-2 border-indigo-600 text-indigo-600'
+                    ? 'border-b-2 border-[#ff7a59] text-[#ff7a59]'
                     : 'text-gray-500 hover:text-gray-700'
                 }`}
               >
@@ -551,7 +551,7 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
                 onClick={() => setActiveTab('reviews')}
                 className={`px-6 py-4 text-sm font-medium focus:outline-none ${
                   activeTab === 'reviews'
-                    ? 'border-b-2 border-indigo-600 text-indigo-600'
+                    ? 'border-b-2 border-[#ff7a59] text-[#ff7a59]'
                     : 'text-gray-500 hover:text-gray-700'
                 }`}
               >
@@ -561,7 +561,7 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
           </div>
 
           {/* Tab Content */}
-          <div className="mt-4 rounded-b-lg bg-white p-6 shadow-sm">
+          <div className="mt-4 rounded-b-3xl ecom-card p-6 shadow-sm">
             {activeTab === 'description' && (
               <div>
                 <h3 className="mb-3 text-lg font-semibold">Product Description</h3>
@@ -604,7 +604,7 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
 
                 <div className="space-y-4">
                   <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
-                    <div className="rounded bg-gray-50 p-4">
+                    <div className="rounded-xl bg-[#f1efe9] p-4">
                       <h4 className="mb-2 font-medium text-gray-800">Audio</h4>
                       <div className="space-y-2 text-sm">
                         <div className="grid grid-cols-2">
@@ -625,7 +625,7 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
                         </div>
                       </div>
                     </div>
-                    <div className="rounded bg-gray-50 p-4">
+                    <div className="rounded-xl bg-[#f1efe9] p-4">
                       <h4 className="mb-2 font-medium text-gray-800">Battery</h4>
                       <div className="space-y-2 text-sm">
                         <div className="grid grid-cols-2">
@@ -661,11 +661,11 @@ const ProductDetail = ({ product, variationOptions, relatedProducts }: ProductDe
         </div>
 
         {/* Related Products */}
-        <div className="mt-12 bg-white py-12">
+        <div className="mt-12 py-12">
           <div className="container mx-auto px-4">
             <div className="mb-8 flex items-center justify-between">
               <h2 className="text-2xl font-bold">Related Products</h2>
-              <Link href="/products" className="text-indigo-600 hover:text-indigo-800">
+              <Link href={route('shop')} className="text-[#ff7a59] hover:text-[#ff5a2f]">
                 View All
               </Link>
             </div>

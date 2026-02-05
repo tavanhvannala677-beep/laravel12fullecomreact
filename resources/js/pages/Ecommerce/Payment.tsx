@@ -51,6 +51,7 @@ export default function Payment({
 
   const { data, setData, post, processing, errors } = useForm({
     payment_method: 'card',
+    payment_reference: '',
     agree: false,
   })
 
@@ -70,18 +71,18 @@ export default function Payment({
     <EcomLayout>
       <Head title="Payment - ShopMart" />
       {/* Breadcrumb */}
-      <div className="bg-gray-100 py-3">
+      <div className="bg-white/70 py-3 backdrop-blur">
         <div className="container mx-auto px-4">
           <div className="flex items-center text-sm text-gray-600">
-            <Link href={route('home')} className="hover:text-indigo-600">
+            <Link href={route('home')} className="hover:text-[#ff7a59]">
               Home
             </Link>
             <span className="mx-2">/</span>
-            <Link href={route('cart.index')} className="hover:text-indigo-600">
+            <Link href={route('cart.index')} className="hover:text-[#ff7a59]">
               Shopping Cart
             </Link>
             <span className="mx-2">/</span>
-            <Link href={route('checkout')} className="hover:text-indigo-600">
+            <Link href={route('checkout')} className="hover:text-[#ff7a59]">
               Checkout
             </Link>
             <span className="mx-2">/</span>
@@ -93,7 +94,7 @@ export default function Payment({
       <div className="container mx-auto px-4 py-8">
         <h1 className="mb-6 text-2xl font-bold">Payment Method</h1>
         {/* Billing Information Summary */}
-        <div className="mb-6 rounded-lg bg-gray-50 p-4">
+        <div className="mb-6 rounded-3xl bg-white/80 p-4 shadow-sm">
           <h3 className="mb-3 text-lg font-semibold">Billing Information</h3>
           <div className="grid grid-cols-1 gap-2 md:grid-cols-2">
             <div>
@@ -128,7 +129,7 @@ export default function Payment({
           <div className="mt-3">
             <Link
               href={route('checkout')}
-              className="text-sm text-indigo-600 hover:text-indigo-800"
+              className="text-sm text-[#ff7a59] hover:text-[#ff5a2f]"
             >
               Edit billing information
             </Link>
@@ -137,7 +138,7 @@ export default function Payment({
         <div className="flex flex-col gap-8 lg:flex-row">
           {/* Payment Methods */}
           <div className="lg:w-2/3">
-            <div className="mb-6 overflow-hidden rounded-lg bg-white shadow-sm">
+            <div className="mb-6 overflow-hidden rounded-3xl ecom-card">
               <div className="p-6">
                 <h2 className="mb-4 text-lg font-semibold">Select Payment Method</h2>
                 <form onSubmit={handleSubmit}>
@@ -151,7 +152,7 @@ export default function Payment({
                           value="card"
                           checked={data.payment_method === 'card'}
                           onChange={(e) => setData('payment_method', e.target.value)}
-                          className="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500"
+                          className="h-4 w-4 border-gray-300 text-[#ff7a59] focus:ring-orange-200"
                         />
                         <span className="ml-3 text-sm font-medium text-gray-900">
                           Credit / Debit Card
@@ -238,7 +239,7 @@ export default function Payment({
                           value="paypal"
                           checked={data.payment_method === 'paypal'}
                           onChange={(e) => setData('payment_method', e.target.value)}
-                          className="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500"
+                          className="h-4 w-4 border-gray-300 text-[#ff7a59] focus:ring-orange-200"
                         />
                         <span className="ml-3 text-sm font-medium text-gray-900">PayPal</span>
                       </label>
@@ -259,7 +260,7 @@ export default function Payment({
                           value="apple-pay"
                           checked={data.payment_method === 'apple-pay'}
                           onChange={(e) => setData('payment_method', e.target.value)}
-                          className="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500"
+                          className="h-4 w-4 border-gray-300 text-[#ff7a59] focus:ring-orange-200"
                         />
                         <span className="ml-3 text-sm font-medium text-gray-900">Apple Pay</span>
                       </label>
@@ -280,7 +281,7 @@ export default function Payment({
                           value="cod"
                           checked={data.payment_method === 'cod'}
                           onChange={(e) => setData('payment_method', e.target.value)}
-                          className="h-4 w-4 border-gray-300 text-indigo-600 focus:ring-indigo-500"
+                          className="h-4 w-4 border-gray-300 text-[#ff7a59] focus:ring-orange-200"
                         />
                         <span className="ml-3 text-sm font-medium text-gray-900">
                           Cash on Delivery
@@ -294,6 +295,41 @@ export default function Payment({
                         </div>
                       )}
                     </div>
+                    {/* Bank Transfer */}
+                    <div className="overflow-hidden rounded-md border border-gray-200">
+                      <label className="flex cursor-pointer items-center p-4">
+                        <input
+                          type="radio"
+                          name="payment_method"
+                          value="bank_transfer"
+                          checked={data.payment_method === 'bank_transfer'}
+                          onChange={(e) => setData('payment_method', e.target.value)}
+                          className="h-4 w-4 border-gray-300 text-[#ff7a59] focus:ring-orange-200"
+                        />
+                        <span className="ml-3 text-sm font-medium text-gray-900">
+                          Bank Transfer
+                        </span>
+                      </label>
+                      {data.payment_method === 'bank_transfer' && (
+                        <div className="border-t bg-gray-50 p-4">
+                          <p className="text-sm text-gray-600">
+                            Transfer to our bank account. You can upload the slip from your order
+                            page after placing the order.
+                          </p>
+                          <div className="mt-3">
+                            <label className="mb-1 block text-sm font-medium text-gray-700">
+                              Transfer Reference (optional)
+                            </label>
+                            <input
+                              type="text"
+                              className="w-full rounded-md border border-gray-300 px-3 py-2"
+                              value={data.payment_reference}
+                              onChange={(e) => setData('payment_reference', e.target.value)}
+                            />
+                          </div>
+                        </div>
+                      )}
+                    </div>
                   </div>
                   <div className="mb-6">
                     <label className="flex items-center">
@@ -301,16 +337,16 @@ export default function Payment({
                         type="checkbox"
                         checked={data.agree}
                         onChange={(e) => setData('agree', e.target.checked)}
-                        className="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"
+                        className="h-4 w-4 rounded border-gray-300 text-[#ff7a59] focus:ring-orange-200"
                         required
                       />
                       <span className="ml-2 text-sm text-gray-600">
                         I agree to the{' '}
-                        <a href="#" className="text-indigo-600 hover:text-indigo-800">
+                        <a href="#" className="text-[#ff7a59] hover:text-[#ff5a2f]">
                           Terms & Conditions
                         </a>{' '}
                         and{' '}
-                        <a href="#" className="text-indigo-600 hover:text-indigo-800">
+                        <a href="#" className="text-[#ff7a59] hover:text-[#ff5a2f]">
                           Privacy Policy
                         </a>
                       </span>
@@ -319,7 +355,7 @@ export default function Payment({
                   <button
                     type="submit"
                     disabled={processing}
-                    className="w-full rounded-md bg-indigo-600 py-3 text-white hover:bg-indigo-700 disabled:cursor-not-allowed disabled:opacity-50"
+                    className="w-full rounded-full ecom-btn-primary py-3 text-white disabled:cursor-not-allowed disabled:opacity-50"
                   >
                     {processing ? 'Processing...' : `Pay Now ${formatPrice(totalPrice)}`}
                   </button>
@@ -329,7 +365,7 @@ export default function Payment({
           </div>
           {/* Order Summary */}
           <div className="lg:w-1/3">
-            <div className="sticky top-6 overflow-hidden rounded-lg bg-white shadow-sm">
+            <div className="sticky top-6 overflow-hidden rounded-3xl ecom-card">
               <div className="p-6">
                 <h2 className="mb-4 text-lg font-semibold">Order Summary</h2>
 
@@ -378,7 +414,7 @@ export default function Payment({
                   </div>
                   <div className="flex justify-between border-t pt-3 text-sm">
                     <span className="font-semibold">Total</span>
-                    <span className="text-lg font-bold text-indigo-600">
+                    <span className="text-lg font-bold text-[#0f766e]">
                       {formatPrice(totalPrice)}
                     </span>
                   </div>

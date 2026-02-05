@@ -7,14 +7,12 @@ use App\Http\Controllers\Controller;
 use App\Http\Requests\BrandStoreUpdateRequest;
 use App\Http\Requests\CtaegoryStoreUpdateRequest;
 use Illuminate\Http\Request;
-use Inertia\Response;
 use App\Models\Brand;
 use Illuminate\Http\RedirectResponse;
-use Inertia\Inertia;
 
 class BrandController extends Controller
 {
-    public function index(Request $request): Response
+    public function index(Request $request)
     {
         $perPage = $request->input('perPage', 10);
         $search = $request->input('search', '');
@@ -33,26 +31,14 @@ class BrandController extends Controller
             return $brand;
         });
 
-        return Inertia::render('Admin/Brands/Index', [
+        return view('admin.brands.index', [
             'brands' => $brands,
-            'filters' => [
-                'search' => $search,
-                'sort' => $sort,
-                'direction' => $direction,
-                'perPage' => $perPage,
-                'page' => $request->input('page', 1),
-            ],
-            'can' => [
-                'create' => true,
-                'edit' => true,
-                'delete' => true
-            ]
         ]);
     }
 
-    public function create(Request $request): Response
+    public function create(Request $request)
     {
-        return Inertia::render('Admin/Brands/Create');
+        return view('admin.brands.create');
     }
 
     public function store(BrandStoreUpdateRequest $request): RedirectResponse
@@ -66,11 +52,11 @@ class BrandController extends Controller
         return redirect()->route('admin.brands.index')->with('success', 'Brand created successfully.');
     }
 
-    public function edit($id): Response
+    public function edit($id)
     {
         $brand = Brand::findOrFail($id);
         $brand->image = asset('storage/' . $brand->image);
-        return Inertia::render('Admin/Brands/Edit', [
+        return view('admin.brands.edit', [
             'brand' => $brand,
         ]);
     }

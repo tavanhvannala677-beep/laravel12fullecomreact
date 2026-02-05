@@ -4,16 +4,15 @@ namespace App\Http\Controllers\Admin;
 
 use App\Http\Controllers\Controller;
 use Illuminate\Http\Request;
-use Inertia\Response;
-use Inertia\Inertia;
 use App\Models\Order;
 use Illuminate\Http\RedirectResponse;
 use App\Http\Resources\OrderResource;
+use App\Services\InventoryService;
 use Illuminate\Support\Facades\Log;
 
 class OrderController extends Controller
 {
-    public function index(Request $request): Response
+    public function index(Request $request)
     {
         $perPage = $request->input('perPage', 10);
         $search = $request->input('search', '');
@@ -52,6 +51,7 @@ class OrderController extends Controller
 
         // Transform the data for the frontend
         $orders->getCollection()->transform(function ($order) {
+            $paymentSlipStatus = $order->payment_slip_path ? 'uploaded' : 'none';
             return [
                 'id' => $order->id,
                 'order_number' => $order->order_number,
@@ -61,31 +61,33 @@ class OrderController extends Controller
                 'status' => $order->status,
                 'payment_status' => $order->payment_status,
                 'payment_method' => $order->payment_method,
+                'payment_slip' => $paymentSlipStatus,
                 'created_at' => $order->created_at->format('Y-m-d H:i:s'),
                 'items_count' => $order->orderItems->count(),
             ];
         });
 
-        return Inertia::render('Admin/Orders/Index', [
-            'orders' => $orders,
-            'filters' => [
-                'search' => $search,
-                'sort' => $sort,
-                'direction' => $direction,
-                'perPage' => $perPage,
-                'status' => $status,
-                'payment_status' => $paymentStatus,
-                'page' => $request->input('page', 1),
-            ],
+        return view('admin.orders.index', [
+            'orders' => $orders->items(),
+            'paginator' => $orders,
+        ]);
+    }
+
+    public function show(Order $order)
+    {
+        $order->load(['user', 'orderItems.product.brand', 'orderItems.product.category']);
+
+        return view('admin.orders.show', [
+            'order' => (new OrderResource($order))->resolve(),
             'statuses' => [
                 'pending' => 'Pending',
-                'confirmed' => 'Confirmed',
-                'preparing' => 'Preparing',
-                'ready_for_pickup' => 'Ready for Pickup',
-                'out_for_delivery' => 'Out for Delivery',
-                'delivered' => 'Delivered',
+                'pending_payment' => 'Pending Payment',
+                'paid' => 'Paid',
+                'processing' => 'Processing',
+                'shipped' => 'Shipped',
                 'completed' => 'Completed',
                 'cancelled' => 'Cancelled',
+                'refunded' => 'Refunded',
             ],
             'paymentStatuses' => [
                 'pending' => 'Pending',
@@ -93,27 +95,13 @@ class OrderController extends Controller
                 'failed' => 'Failed',
                 'refunded' => 'Refunded',
             ],
-            'can' => [
-                'create' => false,
-                'edit' => true,
-                'delete' => false
-            ]
-        ]);
-    }
-
-    public function show(Order $order): Response
-    {
-        $order->load(['user', 'orderItems.product.brand', 'orderItems.product.category']);
-
-        return Inertia::render('Admin/Orders/Show', [
-            'order' => new OrderResource($order)
         ]);
     }
 
     public function update(Request $request, Order $order): RedirectResponse
     {
         $request->validate([
-            'status' => 'required|string|in:pending,confirmed,preparing,ready_for_pickup,out_for_delivery,delivered,completed,cancelled',
+            'status' => 'required|string|in:pending,pending_payment,paid,processing,shipped,completed,cancelled,refunded',
             'payment_status' => 'nullable|string|in:pending,paid,failed,refunded',
             'tracking_number' => 'nullable|string|max:255',
             'admin_notes' => 'nullable|string|max:1000',
@@ -132,21 +120,23 @@ class OrderController extends Controller
             ]);
 
             // Update timestamps based on status
-            if ($newStatus === 'delivered' && $oldStatus !== 'delivered') {
-                $order->update(['delivered_at' => now()]);
-            } elseif ($newStatus === 'out_for_delivery' && $oldStatus !== 'out_for_delivery') {
+            if ($newStatus === 'shipped' && $oldStatus !== 'shipped') {
                 $order->update(['shipped_at' => now()]);
+            } elseif ($newStatus === 'completed' && $oldStatus !== 'completed') {
+                $order->update(['delivered_at' => now()]);
+            } elseif ($newStatus === 'cancelled' && $oldStatus !== 'cancelled') {
+                $order->update(['cancelled_at' => now()]);
+                app(InventoryService::class)->releaseFromOrderItems($order->orderItems);
+            } elseif ($newStatus === 'refunded' && $oldStatus !== 'refunded') {
+                $order->update(['refunded_at' => now()]);
+                app(InventoryService::class)->releaseFromOrderItems($order->orderItems);
             }
 
-            // Handle inventory updates for cancelled orders
-            if ($newStatus === 'cancelled' && $oldStatus !== 'cancelled') {
-                foreach ($order->orderItems as $item) {
-                    if ($item->product) {
-                        // For now, we'll just log this. You might want to implement
-                        // more sophisticated inventory management
-                        Log::info("Order cancelled - product {$item->product->name} quantity {$item->quantity} should be returned to inventory");
-                    }
-                }
+            if ($request->payment_status === 'paid' && $order->paid_at === null) {
+                $order->update([
+                    'paid_at' => now(),
+                    'payment_verified_at' => $order->payment_slip_path ? now() : $order->payment_verified_at,
+                ]);
             }
 
             return redirect()->back()->with('success', 'Order updated successfully');

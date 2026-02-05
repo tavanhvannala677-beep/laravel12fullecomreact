@@ -22,6 +22,11 @@ class Order extends Model
         'estimated_delivery' => 'date',
         'shipped_at' => 'date',
         'delivered_at' => 'date',
+        'payment_slip_uploaded_at' => 'datetime',
+        'payment_verified_at' => 'datetime',
+        'paid_at' => 'datetime',
+        'cancelled_at' => 'datetime',
+        'refunded_at' => 'datetime',
     ];
 
     /**
@@ -45,11 +50,8 @@ class Order extends Model
      */
     public static function generateOrderNumber(): string
     {
-        $prefix = 'ORD';
-        $date = now()->format('Ymd');
-        $random = strtoupper(substr(uniqid(), -6));
-
-        return "{$prefix}{$date}{$random}";
+        $lastId = static::max('id') ?? 0;
+        return (string) ($lastId + 1);
     }
 
     /**

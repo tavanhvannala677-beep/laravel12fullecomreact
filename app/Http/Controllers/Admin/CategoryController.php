@@ -6,14 +6,13 @@ use App\Helpers\ImageUploader;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\CtaegoryStoreUpdateRequest;
 use Illuminate\Http\Request;
-use Inertia\Response;
 use App\Models\Category;
 use Illuminate\Http\RedirectResponse;
-use Inertia\Inertia;
+use Illuminate\Support\Str;
 
 class CategoryController extends Controller
 {
-    public function index(Request $request): Response
+    public function index(Request $request)
     {
         $perPage = $request->input('perPage', 10);
         $search = $request->input('search', '');
@@ -28,61 +27,60 @@ class CategoryController extends Controller
             ->paginate($perPage)->withQueryString();
 
         $categories->getCollection()->transform(function ($category) {
-            $category->image = asset('storage/' . $category->image);
+            if ($category->image) {
+                $category->image = Str::startsWith($category->image, ['http://', 'https://'])
+                    ? $category->image
+                    : asset('storage/' . $category->image);
+            }
             if ($category->parent_id) {
                 $category->parent_name = $category->parent->name;
             }
             return $category;
         });
 
-        return Inertia::render('Admin/Categories/Index', [
+        return view('admin.categories.index', [
             'categories' => $categories,
-            'filters' => [
-                'search' => $search,
-                'sort' => $sort,
-                'direction' => $direction,
-                'perPage' => $perPage,
-                'page' => $request->input('page', 1),
-            ],
-            'can' => [
-                'create' => true,
-                'edit' => true,
-                'delete' => true
-            ]
         ]);
     }
 
-    public function create(Request $request): Response
+    public function create(Request $request)
     {
         $categories = Category::select('id', 'name')->with("descendants")->isParent()->get();
         $flattenedCategories = $this->flattenCategories($categories);
 
-        return Inertia::render('Admin/Categories/Create', [
+        return view('admin.categories.create', [
             'categories' => $flattenedCategories,
-
         ]);
     }
 
     public function store(CtaegoryStoreUpdateRequest $request): RedirectResponse
     {
-        $data = $request->only('name', 'description', 'parent_id');
+        $data = $request->only('name', 'description', 'parent_id', 'image_url');
 
-        if ($request->hasFile('image')) {
+        if (!empty($data['image_url'])) {
+            $data['image'] = $data['image_url'];
+        } elseif ($request->hasFile('image')) {
             $data['image'] = ImageUploader::uploadImage($request->file('image'), 'categories');
         }
 
-
+        unset($data['image_url']);
         Category::create($data);
         return redirect()->route('admin.categories.index')->with('success', 'Category created successfully.');
     }
 
-    public function edit($id): Response
+    public function edit($id)
     {
         $category = Category::findOrFail($id);
-        $category->image = asset('storage/' . $category->image);
+        $rawImage = $category->image;
+        $category->image_url = Str::startsWith($rawImage, ['http://', 'https://']) ? $rawImage : '';
+        if ($rawImage) {
+            $category->image = Str::startsWith($rawImage, ['http://', 'https://'])
+                ? $rawImage
+                : asset('storage/' . $rawImage);
+        }
         $categories = Category::select('id', 'name')->with("descendants")->isParent()->get();
         $flattenedCategories = $this->flattenCategories($categories);
-        return Inertia::render('Admin/Categories/Edit', [
+        return view('admin.categories.edit', [
             'category' => $category,
             'categories' => $flattenedCategories,
         ]);
@@ -91,13 +89,21 @@ class CategoryController extends Controller
     public function update(CtaegoryStoreUpdateRequest $request, Category $category): RedirectResponse
     {
         // $category = Category::findOrFail($id);
-        $data = $request->only('name', 'description', 'parent_id');
+        $data = $request->only('name', 'description', 'parent_id', 'image_url');
 
-        if ($request->hasFile('image')) {
-            ImageUploader::deleteImage($category->image);
+        if (!empty($data['image_url'])) {
+            if ($category->image && !Str::startsWith($category->image, ['http://', 'https://'])) {
+                ImageUploader::deleteImage($category->image);
+            }
+            $data['image'] = $data['image_url'];
+        } elseif ($request->hasFile('image')) {
+            if ($category->image && !Str::startsWith($category->image, ['http://', 'https://'])) {
+                ImageUploader::deleteImage($category->image);
+            }
             $data['image'] = ImageUploader::uploadImage($request->file('image'), 'categories');
         }
 
+        unset($data['image_url']);
         $category->update($data);
         return redirect()->route('admin.categories.index')->with('success', 'Category updated successfully.');
     }
@@ -105,7 +111,9 @@ class CategoryController extends Controller
     public function destroy($id): RedirectResponse
     {
         $category = Category::findOrFail($id);
-        ImageUploader::deleteImage($category->image);
+        if ($category->image && !Str::startsWith($category->image, ['http://', 'https://'])) {
+            ImageUploader::deleteImage($category->image);
+        }
         $category->delete();
         return redirect()->route('admin.categories.index')->with('success', 'Category deleted successfully.');
     }

@@ -247,7 +247,10 @@ class CartService
             return; // No items to move
         }
         foreach ($cartItems as $cartItem) {
-            $existingItem = Cart::where('product_id', $cartItem['product_id'])->where('user_id', $cartItem['user_id'])->where('variation_type_option_ids', $cartItem['option_ids'])->first();
+            $existingItem = Cart::where('product_id', $cartItem['product_id'])
+                ->where('user_id', $userId)
+                ->where('variation_type_option_ids', $cartItem['option_ids'])
+                ->first();
             if ($existingItem) {
                 $existingItem->quantity = $cartItem['quantity'];
                 $existingItem->save();
