@@ -23,17 +23,43 @@
                 <p class="text-xs uppercase tracking-[0.2em] text-gray-500">Product</p>
                 <h1 class="mt-2 text-3xl font-semibold text-[#0b1220]">{{ $product['name'] }}</h1>
                 <p class="mt-4 text-lg font-semibold text-[#0f766e]">${{ $product['price'] }}</p>
+                @if (!empty($product['description']))
+                    <p class="mt-4 text-sm text-gray-600">{{ $product['description'] }}</p>
+                @endif
                 <form class="mt-6 space-y-4" method="post" action="{{ route('cart.store', $product['id']) }}">
                     @csrf
                     @if (!empty($product['variationTypes']))
                         @foreach ($product['variationTypes'] as $type)
+                            @php
+                                $selectedOption = old('option_ids.' . $type['id']);
+                                $isImageType = ($type['type'] ?? '') === 'image';
+                            @endphp
                             <div>
                                 <label class="text-sm font-semibold text-gray-700">{{ $type['name'] }}</label>
-                                <select name="option_ids[]" class="mt-2 w-full rounded-xl border border-gray-200 px-3 py-2 text-sm">
+                                <div class="mt-2 grid gap-2 {{ $isImageType ? 'grid-cols-4 sm:grid-cols-6' : 'grid-cols-2 sm:grid-cols-3' }}">
                                     @foreach ($type['options'] as $option)
-                                        <option value="{{ $option['id'] }}">{{ $option['name'] }}</option>
+                                        @php
+                                            $optionImage = $option['images'][0]['small'] ?? null;
+                                            $checked = $selectedOption ? (int) $selectedOption === (int) $option['id'] : $loop->first;
+                                        @endphp
+                                        <label class="group cursor-pointer">
+                                            <input
+                                                type="radio"
+                                                name="option_ids[{{ $type['id'] }}]"
+                                                value="{{ $option['id'] }}"
+                                                class="peer sr-only"
+                                                @checked($checked)
+                                            >
+                                            <div class="flex items-center justify-center rounded-xl border border-gray-200 bg-white px-3 py-2 text-sm text-gray-700 transition hover:border-orange-300 peer-checked:border-orange-500 peer-checked:ring-2 peer-checked:ring-orange-200">
+                                                @if ($isImageType && $optionImage)
+                                                    <img src="{{ $optionImage }}" alt="{{ $option['name'] }}" class="h-10 w-10 rounded-lg object-cover">
+                                                @else
+                                                    <span class="text-xs font-semibold">{{ $option['name'] }}</span>
+                                                @endif
+                                            </div>
+                                        </label>
                                     @endforeach
-                                </select>
+                                </div>
                             </div>
                         @endforeach
                     @endif
@@ -45,6 +71,56 @@
                 </form>
                 <div class="mt-8 text-sm text-gray-600">
                     <p>Secure checkout • Fast delivery • Easy returns</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-12">
+            <div class="ecom-card rounded-2xl p-6">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <h2 class="text-xl font-semibold text-[#0b1220]">รีวิวจากผู้ซื้อ</h2>
+                    @if ($averageRating)
+                        <div class="text-sm text-gray-600">คะแนนเฉลี่ย {{ $averageRating }}/5</div>
+                    @endif
+                </div>
+
+                @auth
+                    <form method="post" action="{{ route('product.reviews.store', $product['id']) }}" class="mt-4 grid gap-3 md:grid-cols-[140px_1fr]">
+                        @csrf
+                        <select name="rating" class="rounded-xl border border-gray-200 px-3 py-2 text-sm">
+                            <option value="">ให้คะแนน (ไม่บังคับ)</option>
+                            <option value="5">5 ดาว</option>
+                            <option value="4">4 ดาว</option>
+                            <option value="3">3 ดาว</option>
+                            <option value="2">2 ดาว</option>
+                            <option value="1">1 ดาว</option>
+                        </select>
+                        <textarea name="comment" rows="3" placeholder="พิมพ์ความคิดเห็น..." class="rounded-xl border border-gray-200 px-3 py-2 text-sm" required>{{ old('comment') }}</textarea>
+                        <div class="md:col-span-2">
+                            <button class="rounded-full ecom-btn-primary px-5 py-2 text-sm font-semibold">ส่งรีวิว</button>
+                        </div>
+                    </form>
+                @else
+                    <div class="mt-4 text-sm text-gray-600">
+                        กรุณา <a href="{{ route('login') }}" class="text-orange-600 underline">เข้าสู่ระบบ</a> เพื่อเขียนรีวิว
+                    </div>
+                @endauth
+
+                <div class="mt-6 space-y-4">
+                    @forelse ($reviews as $review)
+                        <div class="rounded-xl border border-gray-100 bg-white p-4">
+                            <div class="flex items-center justify-between">
+                                <p class="text-sm font-semibold text-[#0b1220]">{{ $review->user->name ?? 'User' }}</p>
+                                @if ($review->rating)
+                                    <span class="text-xs text-orange-600">{{ $review->rating }}/5</span>
+                                @endif
+                            </div>
+                            <p class="mt-2 text-sm text-gray-600">{{ $review->comment }}</p>
+                            <p class="mt-2 text-xs text-gray-400">{{ $review->created_at->format('Y-m-d H:i') }}</p>
+                        </div>
+                    @empty
+                        <p class="text-sm text-gray-500">ยังไม่มีรีวิว</p>
+                    @endforelse
                 </div>
             </div>
         </div>

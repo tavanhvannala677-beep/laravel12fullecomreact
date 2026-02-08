@@ -13,4 +13,17 @@
         @endif
         <button class="mt-6 rounded-lg bg-slate-900 px-4 py-2 text-sm text-white">Update</button>
     </form>
+
+    <div class="mt-6 rounded-lg border border-slate-200 bg-white p-6">
+        <h2 class="text-sm font-semibold text-slate-700">ตัวเลือกสินค้า (สี/ไซส์)</h2>
+        <p class="mt-2 text-sm text-slate-500">ต้องตั้ง Variation Types และ Variations ก่อน ถึงจะเห็นบนหน้าสินค้า</p>
+        <div class="mt-4 flex flex-wrap gap-3">
+            <a href="{{ route('admin.products.variation-types.index', $product->id) }}" class="rounded-lg bg-slate-900 px-4 py-2 text-sm text-white">
+                ตั้งค่า Variation Types
+            </a>
+            <a href="{{ route('admin.products.variations.index', $product->id) }}" class="rounded-lg border border-slate-200 px-4 py-2 text-sm text-slate-700">
+                ตั้งค่า Variations (ราคา/สต็อก)
+            </a>
+        </div>
+    </div>
 @endsection

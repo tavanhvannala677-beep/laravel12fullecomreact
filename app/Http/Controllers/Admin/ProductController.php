@@ -22,7 +22,7 @@ class ProductController extends Controller
         $sort = $request->input('sort', 'id');
         $direction = $request->input('direction', 'asc');
 
-        $products = Product::select('id', 'name', 'slug')
+        $products = Product::select('id', 'name', 'slug', 'quantity')
             ->when($search, function ($query, $search) {
                 $query->where('name', 'like', '%' . $search . '%');
             })

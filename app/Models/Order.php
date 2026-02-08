@@ -50,8 +50,11 @@ class Order extends Model
      */
     public static function generateOrderNumber(): string
     {
-        $lastId = static::max('id') ?? 0;
-        return (string) ($lastId + 1);
+        $prefix = 'ORD';
+        $date = now()->format('Ymd');
+        $random = strtoupper(substr(uniqid(), -6));
+
+        return "{$prefix}{$date}{$random}";
     }
 
     /**

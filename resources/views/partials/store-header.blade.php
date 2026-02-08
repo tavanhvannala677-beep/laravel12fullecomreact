@@ -2,10 +2,10 @@
     $cartCount = $cartCount ?? app(\App\Services\CartService::class)->getCartCount();
 @endphp
 <header class="relative z-20">
-    <div class="bg-[#0b1220] py-2 text-white">
+    <div class="bg-gradient-to-r from-[#ff6a1f] via-[#ff7a1a] to-[#ff9a3a] py-2 text-white">
         <div class="container mx-auto flex items-center justify-between px-4 text-sm">
             <div class="flex items-center gap-3">
-                <span class="rounded-full bg-white/10 px-3 py-1 text-xs uppercase tracking-[0.2em]">ShopMart</span>
+                <span class="rounded-full bg-white/20 px-3 py-1 text-xs uppercase tracking-[0.2em]">sunshop</span>
             </div>
             <div class="flex items-center gap-4">
                 <span>USD</span>
@@ -15,8 +15,8 @@
     </div>
     <div class="sticky top-0 bg-white/90 shadow-sm backdrop-blur">
         <div class="container mx-auto flex items-center justify-between px-4 py-4">
-            <a href="{{ route('home') }}" class="text-2xl font-semibold tracking-tight text-[#0b1220]">
-                Shop<span class="text-[#ff7a59]">Mart</span>
+            <a href="{{ route('home') }}" class="text-2xl font-semibold tracking-tight text-[#1a120b]">
+                sun<span class="text-[#ff6a1f]">shop</span>
             </a>
             <div class="hidden w-full max-w-xl px-8 lg:block">
                 <form action="{{ route('shop') }}" method="get" class="relative">
@@ -25,7 +25,7 @@
                         name="search"
                         value="{{ request('search') }}"
                         placeholder="Search for products..."
-                        class="w-full rounded-full border border-gray-200 bg-white px-4 py-2 text-sm shadow-sm focus:outline-none focus:ring-2 focus:ring-orange-200"
+                        class="w-full rounded-full border border-orange-100 bg-white px-4 py-2 text-sm shadow-sm focus:outline-none focus:ring-2 focus:ring-orange-200"
                     />
                     <button class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500">Search</button>
                 </form>

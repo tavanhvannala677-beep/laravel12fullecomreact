@@ -63,6 +63,11 @@ class Product extends Model implements HasMedia
         return $this->hasMany(ProductVariation::class);
     }
 
+    public function reviews(): HasMany
+    {
+        return $this->hasMany(ProductReview::class)->latest();
+    }
+
     public function getFirstImageUrl($collectionName = 'images', $conversion = 'small'): string
     {
         if (!empty($this->image_url)) {

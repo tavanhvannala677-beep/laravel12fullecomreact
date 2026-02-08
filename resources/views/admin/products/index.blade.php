@@ -11,6 +11,7 @@
                 <tr>
                     <th class="px-4 py-3">Name</th>
                     <th class="px-4 py-3">Slug</th>
+                    <th class="px-4 py-3">Quantity</th>
                     <th class="px-4 py-3"></th>
                 </tr>
             </thead>
@@ -19,6 +20,7 @@
                     <tr class="border-t border-slate-100">
                         <td class="px-4 py-3 font-medium">{{ $product->name }}</td>
                         <td class="px-4 py-3 text-slate-500">{{ $product->slug }}</td>
+                        <td class="px-4 py-3 text-slate-500">{{ $product->quantity }}</td>
                         <td class="px-4 py-3 text-right">
                             <a href="{{ route('admin.products.edit', $product->id) }}" class="text-slate-600 hover:text-slate-900">Edit</a>
                             <form method="post" action="{{ route('admin.products.destroy', $product->id) }}" class="inline">

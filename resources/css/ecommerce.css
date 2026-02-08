@@ -25,29 +25,29 @@
     transition: all 0.3s;
 }
 .product-image-thumb.active {
-    border-color: #4f46e5;
+    border-color: var(--ecom-accent);
 }
 
 :root {
-    --ecom-ink: #0b1220;
-    --ecom-ink-soft: #1b2433;
-    --ecom-cream: #f7f3ed;
+    --ecom-ink: #1a120b;
+    --ecom-ink-soft: #2b1c12;
+    --ecom-cream: #fff4ea;
     --ecom-card: #ffffff;
-    --ecom-mist: #e8eef4;
-    --ecom-accent: #ff7a59;
-    --ecom-accent-strong: #ff5a2f;
-    --ecom-ocean: #1d4ed8;
-    --ecom-ocean-soft: #93c5fd;
-    --ecom-forest: #0f766e;
-    --ecom-warning: #b45309;
+    --ecom-mist: #ffe5d2;
+    --ecom-accent: #ff7a1a;
+    --ecom-accent-strong: #ff4d00;
+    --ecom-ocean: #ff6a00;
+    --ecom-ocean-soft: #ffd2b2;
+    --ecom-forest: #cc4e00;
+    --ecom-warning: #c2410c;
 }
 
 .ecom-app {
     font-family: "Space Grotesk", "Besley", serif;
     color: var(--ecom-ink);
-    background: radial-gradient(circle at top left, rgba(255, 122, 89, 0.08), transparent 55%),
-        radial-gradient(circle at 30% 10%, rgba(29, 78, 216, 0.12), transparent 45%),
-        linear-gradient(180deg, #fbf8f4 0%, #f4f1ec 60%, #f1efe9 100%);
+    background: radial-gradient(circle at top left, rgba(255, 122, 26, 0.14), transparent 55%),
+        radial-gradient(circle at 65% 12%, rgba(255, 90, 31, 0.12), transparent 45%),
+        linear-gradient(180deg, #fff7ef 0%, #fff1e6 55%, #ffe8d4 100%);
     min-height: 100vh;
 }
 
@@ -55,15 +55,15 @@
     position: absolute;
     inset: 0;
     pointer-events: none;
-    background-image: radial-gradient(rgba(15, 23, 42, 0.06) 1px, transparent 1px);
+    background-image: radial-gradient(rgba(255, 140, 69, 0.18) 1px, transparent 1px);
     background-size: 22px 22px;
     opacity: 0.5;
 }
 
 .ecom-card {
     background: var(--ecom-card);
-    border: 1px solid rgba(15, 23, 42, 0.08);
-    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+    border: 1px solid rgba(255, 122, 26, 0.18);
+    box-shadow: 0 20px 45px rgba(255, 90, 31, 0.12);
 }
 
 .ecom-pill {
@@ -72,17 +72,17 @@
 }
 
 .ecom-link {
-    color: var(--ecom-ocean);
+    color: var(--ecom-accent-strong);
 }
 
 .ecom-link:hover {
-    color: var(--ecom-forest);
+    color: var(--ecom-accent);
 }
 
 .ecom-btn-primary {
     background: linear-gradient(135deg, var(--ecom-accent) 0%, var(--ecom-accent-strong) 100%);
     color: #fff;
-    box-shadow: 0 16px 28px rgba(255, 90, 47, 0.25);
+    box-shadow: 0 16px 28px rgba(255, 90, 0, 0.28);
 }
 
 .ecom-btn-secondary {

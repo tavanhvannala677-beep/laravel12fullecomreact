@@ -9,6 +9,7 @@
                     <th class="px-4 py-3">Order</th>
                     <th class="px-4 py-3">Customer</th>
                     <th class="px-4 py-3">Total</th>
+                    <th class="px-4 py-3">Date</th>
                     <th class="px-4 py-3">Status</th>
                     <th class="px-4 py-3">Payment</th>
                     <th class="px-4 py-3">Slip</th>
@@ -21,6 +22,7 @@
                         <td class="px-4 py-3 font-medium">#{{ $order['order_number'] }}</td>
                         <td class="px-4 py-3 text-slate-500">{{ $order['customer_email'] }}</td>
                         <td class="px-4 py-3 text-slate-700">${{ number_format($order['total_price'], 2) }}</td>
+                        <td class="px-4 py-3 text-slate-500">{{ $order['created_at'] }}</td>
                         <td class="px-4 py-3 text-slate-500">{{ $order['status'] }}</td>
                         <td class="px-4 py-3 text-slate-500">{{ $order['payment_status'] }}</td>
                         <td class="px-4 py-3 text-slate-500">{{ $order['payment_slip'] }}</td>

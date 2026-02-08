@@ -36,6 +36,8 @@ class HomeController extends Controller
     {
         $product = Product::where('slug', $slug)->firstOrFail();
         $productResource = new ProductResource($product);
+        $reviews = $product->reviews()->with('user:id,name')->get();
+        $averageRating = $reviews->count() ? round($reviews->avg('rating'), 1) : null;
         $relatedProducts = ProductListResource::collection(
             Product::where('category_id', $product->category_id)
                 ->where('id', '!=', $product->id)
@@ -46,6 +48,8 @@ class HomeController extends Controller
             'product' => $productResource->resolve(),
             'variationOptions' => request('options', []),
             'relatedProducts' => $relatedProducts->resolve(),
+            'reviews' => $reviews,
+            'averageRating' => $averageRating,
         ]);
     }
 

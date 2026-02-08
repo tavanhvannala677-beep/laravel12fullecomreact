@@ -1,4 +1,4 @@
-@extends('layouts.store', ['title' => 'ShopMart'])
+@extends('layouts.store', ['title' => 'sunshop'])
 
 @section('content')
     <section class="px-4 py-16">

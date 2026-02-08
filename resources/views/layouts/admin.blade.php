@@ -11,11 +11,14 @@
             <aside class="border-r border-slate-200 bg-white p-6">
                 <div class="text-lg font-semibold">Admin</div>
                 <nav class="mt-6 space-y-2 text-sm">
+                    <a class="block rounded-lg px-3 py-2 hover:bg-slate-100" href="{{ route('admin.dashboard') }}">Dashboard</a>
                     <a class="block rounded-lg px-3 py-2 hover:bg-slate-100" href="{{ route('admin.products.index') }}">Products</a>
                     <a class="block rounded-lg px-3 py-2 hover:bg-slate-100" href="{{ route('admin.categories.index') }}">Categories</a>
                     <a class="block rounded-lg px-3 py-2 hover:bg-slate-100" href="{{ route('admin.brands.index') }}">Brands</a>
                     <a class="block rounded-lg px-3 py-2 hover:bg-slate-100" href="{{ route('admin.orders.index') }}">Orders</a>
                     <a class="block rounded-lg px-3 py-2 hover:bg-slate-100" href="{{ route('admin.users.index') }}">Users</a>
+                    <a class="block rounded-lg px-3 py-2 hover:bg-slate-100" href="{{ route('admin.roles.index') }}">Roles</a>
+                    <a class="block rounded-lg px-3 py-2 hover:bg-slate-100" href="{{ route('admin.permissions.index') }}">Permissions</a>
                 </nav>
             </aside>
             <main class="p-8">

@@ -16,8 +16,8 @@ class AdminCheckMiddleware
      */
     public function handle(Request $request, Closure $next): Response
     {
-
-        if (Auth::check() && Auth::user()->role == 'admin') {
+        $user = $request->user();
+        if ($user && ($user->role === 'admin' || $user->hasRole('admin') || $user->hasPermission('access_admin'))) {
             return $next($request);
         }
         return redirect()->route('admin.login')->with('error', 'You are not authorized to access this page');

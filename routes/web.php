@@ -6,6 +6,7 @@ use App\Http\Controllers\HomeController;
 use App\Http\Controllers\CartController;
 use App\Http\Controllers\UserController;
 use App\Http\Controllers\CustomerOrderController;
+use App\Http\Controllers\ProductReviewController;
 use App\Http\Middleware\UserCheckMiddleware;
 
 Route::controller(HomeController::class)->group(function () {
@@ -39,6 +40,8 @@ Route::middleware(['auth'])->group(function () {
     Route::get('/orders/{order}', [CustomerOrderController::class, 'show'])->name('orders.show');
     Route::get('/orders/{order}/invoice', [CustomerOrderController::class, 'invoice'])->name('orders.invoice');
     Route::post('/orders/{order}/payment-slip', [CustomerOrderController::class, 'uploadPaymentSlip'])->name('orders.payment_slip');
+
+    Route::post('/product/{product}/reviews', [ProductReviewController::class, 'store'])->name('product.reviews.store');
 });
 
 Route::middleware(['auth', UserCheckMiddleware::class])->group(function () {

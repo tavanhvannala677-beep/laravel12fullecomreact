@@ -12,7 +12,7 @@
             @csrf
             <div class="lg:col-span-2 space-y-6">
                 <div class="ecom-card rounded-2xl p-6">
-                    <h2 class="text-lg font-semibold text-[#0b1220]">Billing Information</h2>
+                    <h2 class="text-lg font-semibold text-[#0b1220]">ข้อมูลการเรียกเก็บเงิน</h2>
                     <div class="mt-4 grid gap-4 md:grid-cols-2">
                         <input name="first_name" required value="{{ $billingData['first_name'] ?? '' }}" placeholder="First name" class="rounded-xl border border-gray-200 px-3 py-2 text-sm">
                         <input name="last_name" required value="{{ $billingData['last_name'] ?? '' }}" placeholder="Last name" class="rounded-xl border border-gray-200 px-3 py-2 text-sm">
@@ -26,7 +26,7 @@
                     </div>
                 </div>
                 <div class="ecom-card rounded-2xl p-6">
-                    <h2 class="text-lg font-semibold text-[#0b1220]">Shipping Information</h2>
+                    <h2 class="text-lg font-semibold text-[#0b1220]">ข้อมูลการจัดส่ง</h2>
                     <div class="mt-4 grid gap-4 md:grid-cols-2">
                         <input name="shipping_first_name" value="{{ $shippingData['first_name'] ?? '' }}" placeholder="First name" class="rounded-xl border border-gray-200 px-3 py-2 text-sm">
                         <input name="shipping_last_name" value="{{ $shippingData['last_name'] ?? '' }}" placeholder="Last name" class="rounded-xl border border-gray-200 px-3 py-2 text-sm">
